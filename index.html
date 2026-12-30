@@ -1,0 +1,1399 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#153b34"><title>KPBS • Krunid Photo Booth Studio</title>
+<style>
+:root{--accent:#399d79;--accent2:#13634f;--ink:#17332d;--muted:#6e807a;--paper:#f1f7f4;--card:#fff;--border:#dce9e2;--nav:#153b34;--navText:#dbeae4;--shadow:0 12px 34px #244b3a0c;--radius:20px;--danger:#aa413d;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans Thai","Leelawadee UI",Tahoma,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:14px}body.dark{--ink:#e4f1e9;--paper:#102824;--card:#193a33;--border:#33534a;--muted:#acc2b8;--nav:#0b201b;--shadow:none}button,input,select,textarea{font:inherit}button{cursor:pointer;transition:transform .15s,background .15s}button:active{transform:translateY(2px)}button:disabled{opacity:.48;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}button,.button{border:1px solid var(--border);color:var(--ink);background:var(--card);border-radius:12px;padding:10px 15px;font-weight:700;display:inline-flex;justify-content:center;align-items:center;gap:7px;text-decoration:none;white-space:normal}a{color:var(--accent2)}.primary{background:var(--accent);color:white;border-color:var(--accent);box-shadow:0 3px 0 var(--accent2)}.primary:hover{filter:brightness(1.06)}.danger{color:var(--danger)}.small{padding:8px 12px;font-size:12px}.ghost{border-color:transparent;background:transparent}.app{min-height:100vh;display:grid;grid-template-columns:238px minmax(0,1fr)}.sidebar{position:sticky;top:0;height:100dvh;background:var(--nav);color:var(--navText);display:flex;flex-direction:column;padding:24px 14px;z-index:20}.brand{display:flex;align-items:center;gap:11px;padding:4px 8px 30px}.brand-icon{display:grid;place-items:center;background:#d7f6df;color:#176649;font-size:27px;width:49px;height:49px;border-radius:16px;box-shadow:inset 0 -4px 0 #add9c1;flex-shrink:0}.brand b{letter-spacing:2px;font-size:18px;color:#fff}.brand small{display:block;font-size:9px;letter-spacing:1.5px;color:#a2c4b5}.side-toggle{position:absolute;top:89px;right:14px;background:transparent;color:var(--navText);border:0;padding:4px 8px}.sidebar nav{display:grid;gap:5px;margin-top:8px}.nav-btn{display:flex;justify-content:flex-start;border:0;background:transparent;color:var(--navText);padding:12px;gap:12px;text-align:left;font-weight:500}.nav-btn .nav-icon{font-size:18px;min-width:23px;text-align:center}.nav-btn.active{background:#3e715f;color:white;box-shadow:inset 3px 0 #b1e9ca}.nav-btn:hover{background:#ffffff15}.sidebar-foot{margin-top:auto;padding:10px;font-size:12px}.sidebar-foot small{display:block;margin-top:9px;color:#91b3a4;font-size:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#90eab2;margin-right:6px}.app.collapsed{grid-template-columns:76px minmax(0,1fr)}.collapsed .brand>div,.collapsed .nav-label,.collapsed .sidebar-foot{display:none}.collapsed .brand{padding:4px 0 30px}.collapsed .nav-btn{justify-content:center;padding:12px 4px}.collapsed .side-toggle{right:24px}.main{min-width:0}.topbar{min-height:80px;background:var(--card);border-bottom:1px solid var(--border);padding:16px 32px;display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:10}.top-title{display:flex;align-items:center;gap:12px}.topbar b{font-size:19px}.topbar small{display:block;color:var(--muted);font-size:12px;margin-top:2px}.top-actions{display:flex;align-items:center;gap:10px}.chip{display:inline-flex;align-items:center;background:#dff4e8;color:#17634a;border-radius:20px;padding:8px 12px;font-size:12px;font-weight:700;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.icon-button{width:40px;height:40px;padding:0;font-size:19px}.mobile-menu{display:none}main{padding:28px 32px;max-width:1600px;margin:auto;min-height:calc(100dvh - 124px)}footer{text-align:center;color:var(--muted);font-size:11px;padding:15px}.hero{background:linear-gradient(115deg,#164b3e,#347d64 76%,#76ac92);color:#fff;border-radius:26px;display:grid;grid-template-columns:1.5fr 1fr;gap:15px;padding:32px;overflow:hidden;position:relative;min-height:245px;align-items:center;box-shadow:0 12px 30px #27554427}.hero h1{font-size:clamp(28px,3.4vw,48px);line-height:1.18;margin:8px 0 13px;letter-spacing:-1px;max-width:600px}.hero p{color:#d8ede4;line-height:1.7;margin:0 0 22px}.hero .button{color:#153b34;background:#e9fff0;border:0;box-shadow:0 4px #a9d5ba}.hero-art{position:relative;min-height:190px;display:flex;align-items:center;justify-content:center}.mock-strip{box-shadow:0 22px 36px #112a2855;background:#fff;padding:8px 8px 23px;width:106px;transform:rotate(11deg);border-radius:4px;display:grid;gap:6px;z-index:1}.mock-strip>div{height:49px;background:linear-gradient(145deg,#f9c7a2,#f7dfaa);display:grid;place-items:center;color:#986f57;font-size:25px}.mock-strip>div:nth-child(2){background:linear-gradient(145deg,#b9d7ef,#ece7f7);color:#696da2}.mock-strip>div:nth-child(3){background:linear-gradient(145deg,#9dd6bd,#e7efca);color:#537e6a}.mock-strip small{text-align:center;color:#1c3d34;font-size:7px;font-weight:bold}.mock-camera{height:108px;width:145px;background:#f0e4ca;border:5px solid #e4d3b7;border-radius:25px;transform:rotate(-12deg);margin-right:-20px;box-shadow:0 20px 30px #153b3450;position:relative;display:grid;place-items:center}.mock-camera::before{content:"";width:68px;height:68px;background:radial-gradient(circle at 35% 30%,#b4d7cc 0 8%,#44665e 10% 20%,#1d3834 21% 53%,#81968a 54% 61%,#334c43 62%);border-radius:50%;border:5px solid #4a685a}.mock-camera::after{content:"";position:absolute;top:9px;right:12px;width:18px;height:12px;border-radius:3px;background:#749c88}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#b8f2d1}.grid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;min-width:0}.stat{display:flex;gap:14px;align-items:center}.stat-icon{width:49px;height:49px;border-radius:15px;background:#e5f5ed;color:#297454;display:grid;place-items:center;font-size:23px;flex-shrink:0}.stat strong{display:block;font-size:27px;line-height:1.25}.muted,.hint{color:var(--muted);font-size:12px;line-height:1.6}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:25px 0 13px}.section-head h2,h2,h3{margin:0;font-weight:800}h2{font-size:21px}h3{font-size:16px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.stack{display:grid;gap:12px}.space{justify-content:space-between}.field{display:grid;gap:5px;font-size:12px;font-weight:700;color:var(--muted)}input,select,textarea{width:100%;border:1px solid var(--border);background:var(--card);color:var(--ink);border-radius:10px;padding:10px;min-width:0}input[type=checkbox]{width:auto;accent-color:var(--accent)}input[type=range]{padding:2px;accent-color:var(--accent)}input[type=color]{height:38px;padding:4px}textarea{min-height:80px;resize:vertical}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.empty{padding:34px 12px;text-align:center;color:var(--muted);border:2px dashed var(--border);border-radius:16px}.mini-card{border:1px solid var(--border);padding:13px;border-radius:15px;background:var(--card)}.template-card{display:grid;gap:9px;text-align:left;cursor:pointer;border:1px solid var(--border);padding:10px;border-radius:14px;background:var(--card);color:var(--ink);box-shadow:none}.template-card.selected,.active-option{border:2px solid var(--accent)!important}.template-preview{aspect-ratio:4/3;display:grid;place-items:center;border-radius:10px;padding:11px;overflow:hidden}.template-preview .paper{height:100%;max-width:100%;aspect-ratio:2/3;padding:7px;border-radius:3px;display:grid;gap:3px;box-shadow:0 3px 10px #0002}.template-preview .paper i{display:block;background:#fff9;border-radius:2px}.template-name{font-weight:800;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.template-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(143px,1fr));gap:12px}.booth-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(290px,1fr);gap:18px;align-items:start}.camera-box{position:relative;border-radius:18px;overflow:hidden;background:#142c27;min-height:300px;aspect-ratio:4/3;display:grid;place-items:center;color:white}.camera-box video,.camera-box img{width:100%;height:100%;position:absolute;inset:0;object-fit:contain}.camera-box video.mirror{transform:scaleX(-1)}.camera-placeholder{text-align:center;padding:20px;color:#b2cec3}.camera-placeholder span{font-size:45px;display:block}.countdown{position:absolute;font-size:110px;font-weight:900;inset:0;display:grid;place-items:center;pointer-events:none;text-shadow:0 4px 30px #000}.flash{animation:flash .22s ease}@keyframes flash{50%{filter:brightness(5)}}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:8px}.shot{min-height:70px;aspect-ratio:1;border:1px dashed var(--border);border-radius:12px;overflow:hidden;position:relative;background:var(--paper);padding:0}.shot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.shot span{position:absolute;bottom:3px;right:3px;background:#153b34;color:white;padding:3px 6px;border-radius:8px;font-size:11px}.preview-wrap{background:repeating-conic-gradient(#dce4de 0% 25%,#eff3ef 0% 50%) 50% / 16px 16px;border-radius:14px;display:flex;justify-content:center;align-items:center;min-height:240px;padding:14px;overflow:hidden}.preview-wrap canvas{max-width:100%;max-height:500px;object-fit:contain;box-shadow:0 5px 20px #0002;touch-action:none}.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:15px}.photo-card{background:var(--card);border:1px solid var(--border);padding:10px;border-radius:17px;min-width:0}.photo-card img,.photo-card video{width:100%;height:165px;object-fit:contain;background:#e6eee9;border-radius:11px}.photo-card .row{gap:5px}.photo-card .row button{font-size:11px;padding:7px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:420px;text-align:left}th,td{padding:12px;border-bottom:1px solid var(--border)}th{font-size:12px;color:var(--muted)}.toast{position:relative;background:#153b34;color:#fff;border:1px solid #548e77;padding:13px 17px;border-radius:12px;box-shadow:0 10px 30px #0003;animation:slide .25s ease;max-width:min(400px,90vw)}#toasts{position:fixed;bottom:20px;right:20px;z-index:99;display:grid;gap:7px}@keyframes slide{from{transform:translateX(110%);opacity:0}to{transform:translateX(0);opacity:1}}dialog{border:1px solid var(--border);border-radius:20px;background:var(--card);color:var(--ink);padding:0;max-width:min(720px,94vw);width:100%;max-height:90dvh;overflow:auto;box-shadow:0 20px 80px #0004}dialog::backdrop{background:#092a2388;backdrop-filter:blur(3px)}.modal-content{padding:24px;position:relative}.close-dialog{position:absolute;top:8px;right:8px;font-size:24px;border:none;padding:3px 11px}.modal-content h2{padding-right:24px}.qr{display:block;margin:12px auto;background:white;image-rendering:pixelated;max-width:90%}.kiosk .sidebar,.kiosk footer,.kiosk .topbar{display:none}.app.kiosk{display:block}.kiosk main{padding:12px;max-width:none}.display-screen{min-height:70vh;display:grid;place-items:center;background:#102820;border-radius:20px;color:#fff;padding:18px}.display-screen img{max-width:100%;max-height:65vh;object-fit:contain}.display-screen h2{color:#fff}.langpanel{background:#d9f4e5;color:#174a38;padding:10px;border-radius:10px}.progress-track{height:9px;border-radius:8px;background:var(--border);overflow:hidden}.progress-track>div{height:100%;background:var(--accent)}.tag{font-size:10px;background:var(--paper);border-radius:8px;padding:5px 8px}.asset-list{max-height:350px;overflow:auto}.layer-row{display:grid;grid-template-columns:1fr 36px 36px;gap:5px;align-items:center}.layer-row button{padding:6px}.hidden{display:none!important}
+@media(max-width:1050px){.app{grid-template-columns:76px minmax(0,1fr)}.brand>div,.nav-label,.sidebar-foot{display:none}.brand{padding:4px 0 30px}.nav-btn{justify-content:center;padding:12px 4px}.side-toggle{display:none}.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.booth-grid{grid-template-columns:1fr}.hero{padding:24px}.topbar{padding:14px 20px}main{padding:22px 20px}}
+@media(max-width:650px){.app,.app.collapsed{display:block}.sidebar{display:none;position:fixed;left:0;top:0;width:230px;height:100%;box-shadow:10px 0 30px #0004}.sidebar.open{display:flex}.sidebar.open .brand>div,.sidebar.open .nav-label,.sidebar.open .sidebar-foot{display:block}.sidebar.open .nav-btn{justify-content:flex-start;padding:12px}.mobile-menu{display:inline-flex}.topbar{padding:12px;min-height:66px}.topbar b{font-size:15px}.topbar small{font-size:10px}.top-actions .chip{display:none}.top-actions .primary{font-size:11px;padding:7px 9px}.top-actions{gap:5px}.icon-button{width:35px;height:35px}main{padding:15px}.hero{grid-template-columns:1fr;min-height:auto;padding:22px}.hero-art{display:none}.hero h1{font-size:32px}.grid,.grid.two,.grid.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:14px}.stat{gap:8px}.stat-icon{width:37px;height:37px;font-size:17px}.stat strong{font-size:22px}.formgrid{grid-template-columns:1fr}.camera-box{min-height:220px}.section-head{flex-wrap:wrap}.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.template-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.modal-content{padding:18px}.kiosk main{padding:5px}}
+@media print{body>*{display:none!important}body #printArea{display:block!important;margin:0}#printArea img{object-fit:contain;max-width:100%}@page{margin:5mm}}
+</style>
+</head><body>
+<div id="app" class="app">
+<aside id="sidebar" class="sidebar"><div class="brand"><span class="brand-icon">◉</span><div><b>KRUNID</b><small>PHOTO BOOTH STUDIO</small></div></div><button id="collapse" class="side-toggle" title="ย่อ/ขยายเมนู">☰</button><nav id="nav"></nav><div class="sidebar-foot"><span class="dot"></span><span id="connection">Local studio</span><small>KPBS v1.0 · ครูนิดสตูดิโอ</small></div></aside>
+<div class="main"><header class="topbar"><div class="top-title"><button class="icon-button mobile-menu" id="mobileMenu" aria-label="เปิดเมนู">☰</button><div><b id="pageTitle">Dashboard</b><small id="pageSubtitle">พื้นที่สร้างความทรงจำ</small></div></div><div class="top-actions"><span id="eventChip" class="chip">● Demo Event</span><button class="icon-button" id="themeToggle" aria-label="สลับธีม">☀</button><button class="button primary small" id="quickBooth">＋ ถ่ายภาพ</button></div></header><main id="view" tabindex="-1"></main><footer>© ครูนิดสตูดิโอ · Krunid Photo Booth Studio V1.0</footer></div>
+</div>
+<div id="toasts" aria-live="polite"></div><dialog id="modal"><div class="modal-content"><button id="closeModal" class="close-dialog" aria-label="ปิด">×</button><div id="modalBody"></div></div></dialog>
+<input type="file" id="fileInput" accept="image/*" multiple hidden>
+<script>
+// QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase. MIT license.
+(function(){const modules={},cache={};
+modules['QR8bitByte']=function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+};
+modules['QRBitBuffer']=function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+};
+modules['QRErrorCorrectLevel']=function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+};
+modules['QRMaskPattern']=function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+};
+modules['QRMath']=function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+};
+modules['QRMode']=function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+};
+modules['QRPolynomial']=function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+};
+modules['QRRSBlock']=function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+};
+modules['QRUtil']=function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+};
+modules['index']=function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+};
+function req(n){n=n.replace(/^\.\//,'');if(!cache[n]){let m={exports:{}};cache[n]=m;modules[n](m,m.exports,req)}return cache[n].exports}window.QRCode=req('index');})();
+
+'use strict';
+const $=(id)=>document.getElementById(id), q=(s)=>document.querySelector(s), esc=(v)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2), now=()=>new Date().toISOString(), fmt=(v)=>new Date(v).toLocaleString(state.settings.lang==='en'?'en-GB':'th-TH',{dateStyle:'medium',timeStyle:'short'}), wait=ms=>new Promise(r=>setTimeout(r,ms));
+const categories=['Korean Cute','Minimal','Pastel','Wedding','Birthday','School','Graduation','New Year','Christmas','Valentine','Songkran','Loy Krathong','Chinese New Year','Halloween','Thai Classic','Vintage','Nature','Pets','Luxury','Business'];
+const palettes=[['#f5d8e5','#a45a79'],['#e8e6dd','#42423b'],['#f5e4cf','#bd8a62'],['#fff0df','#9a704e'],['#fbe0a8','#c05a6a'],['#d8ebf8','#366c9a'],['#e8dafa','#7651a7'],['#183e49','#ffe08c'],['#d8e8d7','#a34247'],['#ffdce3','#bf426c'],['#bde8ef','#147d99'],['#1d3a5d','#f8d07d'],['#a62336','#ffd283'],['#422c55','#ffba66'],['#e9d6ae','#886d35'],['#e9c4a1','#785340'],['#d8ead7','#376c4a'],['#f4e1bb','#9c7045'],['#193447','#e6c57e'],['#cfe6db','#226e56']];
+const shades=['Classic','Bloom','Studio','Deluxe','Signature'];
+const templates=categories.flatMap((category,i)=>shades.map((variant,j)=>({id:'T'+String(i*5+j+1).padStart(3,'0'),name:category+' · '+variant,category,bg:palettes[i][0],ink:palettes[i][1],layout:[4,2,4,6,1][j],shape:['strip','portrait','grid','grid','portrait'][j],style:j,caption:category==='Wedding'?'LOVE & MEMORIES':category==='School'?'SCHOOL MEMORIES':'GOOD TIMES',layers:[]})));
+const filterList=[['Original','none'],['Korean Soft','brightness(1.09) saturate(.8) contrast(.9)'],['Warm','sepia(.22) saturate(1.2)'],['Cool','hue-rotate(12deg) saturate(.85)'],['Film','contrast(.91) sepia(.23)'],['B&W','grayscale(1)'],['High Contrast','contrast(1.35)'],['Fade','contrast(.78) brightness(1.1)'],['Rose','sepia(.2) hue-rotate(310deg)'],['Golden','sepia(.4) saturate(1.25)'],['Dream','brightness(1.17) contrast(.82)'],['Cinematic','contrast(1.16) saturate(.73)'],['Ocean','hue-rotate(20deg) saturate(.95)'],['Forest','hue-rotate(335deg) saturate(.85)'],['Peach','sepia(.16) brightness(1.13)'],['Retro','sepia(.52) contrast(.92)'],['Noir','grayscale(1) contrast(1.35)'],['Cream','sepia(.12) contrast(.85) brightness(1.11)'],['Bright','brightness(1.27)'],['Dark','brightness(.76) contrast(1.08)'],['Vivid','saturate(1.65)'],['Muted','saturate(.52)'],['Candy','saturate(1.25) brightness(1.12)'],['Lavender','hue-rotate(330deg) saturate(.7)'],['Amber','sepia(.65) saturate(1.35)'],['Sepia','sepia(1)'],['Silver','grayscale(1) brightness(1.16)'],['Soft Focus','blur(1px) contrast(.91) brightness(1.07)'],['Pop','contrast(1.16) saturate(1.45)'],['Clean','brightness(1.06) contrast(1.06)']];
+const themeColors=['#399d79','#3275a8','#9452a8','#bd6171','#a77d42','#258480','#4d65a8','#557a48','#815742','#a44f53','#607d8b','#a46c9c','#008b76','#b46c39','#627aa4','#4f6c47','#9867a9','#3a9588','#a56d6a','#5c5f8f'];
+const sizes={'Photo Strip 2×6':[600,1800],'4×6':[1200,1800],'5×7':[1500,2100],'Square 4×4':[1200,1200],'Instagram Square':[1080,1080],'Instagram Story':[1080,1920],'A4':[2480,3508],'A5':[1748,2480],'Custom':[1200,1800]};
+const navItems=[['dashboard','⌂','แดชบอร์ด','Dashboard'],['booth','◉','ถ่ายภาพ','Photo Booth'],['templates','▦','แม่แบบ','Templates'],['studio','✦','ออกแบบกรอบ','Frame Studio'],['events','▣','กิจกรรม','Events'],['gallery','▧','แกลเลอรี','Gallery'],['guestbook','♡','สมุดอวยพร','Guestbook'],['display','▰','จอแสดงภาพ','Live Display'],['reports','▤','รายงาน','Reports'],['settings','⚙','ตั้งค่า','Settings']];
+const defaultSettings={name:'Krunid Photo Booth Studio',lang:'th',theme:0,dark:false,countdown:3,sound:true,mirror:true,fit:'cover',event:'demo',limit:0,consent:true,cloudUrl:'',printCopies:1,displaySeconds:5,setup:false};
+const initial=()=>({settings:{...defaultSettings},events:[{id:'demo',name:'Demo Event',date:new Date().toISOString().slice(0,10),place:'Krunid Studio',organizer:'ครูนิดสตูดิโอ',caption:'GOOD TIMES',template:'T001',limit:0,days:7,logo:'',watermark:'',consent:true}],photos:[],custom:[],guestbook:[],logs:[],prints:[]});
+let state=initial(), db, page='dashboard', stream=null, captureBusy=false, recorder=null, recordChunks=[], shots=[], count=4, selectedSlot=-1, template={...templates[0],layers:[]}, filter=0, brightness=100, contrast=100, saturation=100, warmth=0, beauty=false, keying=false, sizeName='Photo Strip 2×6', customSize=[1200,1800], orientation='portrait', fit='cover', layoutShape='strip', caption='GOOD TIMES', backgroundImage='', frameImage='', watermark='', gapRatio=.025, corner=14, mat=.06, layers=[], selectedLayer=-1, history=[], redo=[], outputRevision=0, displayTimer, displayIndex=0, cloudToken='', bridge=null, bridgePending=new Map(), bridgeNonce='', sharedMode=false, uploadHandler=null, lastPreview='', lastMedia=null;
+let bc;try{bc=new BroadcastChannel('kpbs-v1');bc.onmessage=async()=>{if(page==='display'||page==='gallery'){await loadState();render();}}}catch{}
+const storageReady=new Promise((resolve,reject)=>{try{let req=indexedDB.open('KPBS-v1',1);req.onupgradeneeded=()=>req.result.createObjectStore('data');req.onsuccess=()=>{db=req.result;resolve()};req.onerror=()=>reject(req.error)}catch(e){reject(e)}});
+storageReady.catch(()=>{});
+async function loadState(){await storageReady;return new Promise((res,rej)=>{let r=db.transaction('data').objectStore('data').get('state');r.onsuccess=()=>{if(r.result){state={...initial(),...r.result,settings:{...defaultSettings,...r.result.settings}}}res()};r.onerror=()=>rej(r.error)})}
+async function persist(){await storageReady;return new Promise((res,rej)=>{let t=db.transaction('data','readwrite');t.objectStore('data').put(state,'state');t.oncomplete=()=>{bc?.postMessage('changed');res()};t.onerror=()=>{toast('บันทึกไม่สำเร็จ: พื้นที่อาจเต็ม');rej(t.error)}})}
+function log(action,detail=''){state.logs.unshift({id:uid(),action,detail,date:now()});state.logs=state.logs.slice(0,500)}
+function toast(msg){let d=document.createElement('div');d.className='toast';d.textContent=msg;$('toasts').append(d);setTimeout(()=>d.remove(),4200)}
+function modal(html){$('modalBody').innerHTML=html;if(!$('modal').open)$('modal').showModal()}
+function closeModal(){if($('modal').open)$('modal').close()}
+function action(id,fn){const e=$(id);if(e)e.onclick=()=>Promise.resolve().then(fn).catch(e=>{console.error(e);toast(e.message||String(e))})}
+const eventNow=()=>state.events.find(e=>e.id===state.settings.event)||state.events[0];const allTemplates=()=>[...templates,...state.custom];const localPhotos=()=>state.photos.filter(p=>p.event===eventNow()?.id);
+function applyTheme(){document.title='KPBS · '+state.settings.name;document.body.classList.toggle('dark',!!state.settings.dark);document.documentElement.style.setProperty('--accent',themeColors[state.settings.theme]||themeColors[0]);$('eventChip').textContent='● '+(eventNow()?.name||'No event');$('connection').textContent=cloudToken?'Cloud connected':'Local studio'}
+function tr(th,en){return state.settings.lang==='en'?en:th}
+function nav(){ $('nav').innerHTML=navItems.map(n=>'<button class="nav-btn '+(n[0]===page?'active':'')+'" data-page="'+n[0]+'" title="'+esc(n[3])+'"><span class="nav-icon">'+n[1]+'</span><span class="nav-label">'+esc(tr(n[2],n[3]))+'</span></button>').join('');$('nav').querySelectorAll('button').forEach(b=>b.onclick=()=>go(b.dataset.page))}
+function go(p){if(!navItems.some(n=>n[0]===p))p='dashboard';if(page==='booth'&&p!=='booth')stopCamera();clearInterval(displayTimer);page=p;$('sidebar').classList.remove('open');render();if(location.protocol!=='file:')historyRoute(p)}
+function historyRoute(p){try{window.history.replaceState(null,'','#'+p)}catch{}}
+function render(){applyTheme();nav();const n=navItems.find(n=>n[0]===page);$('pageTitle').textContent=tr(n[2],n[3]);$('pageSubtitle').textContent=n[3];$('view').innerHTML='';({dashboard,booth,templatePage,studio,events,gallery,guestbook,display,reports,settings}[page==='templates'?'templatePage':page]||dashboard)()}
+function stat(icon,label,value){return '<div class="card stat"><div class="stat-icon">'+icon+'</div><div><span class="muted">'+esc(label)+'</span><strong>'+esc(value)+'</strong></div></div>'}
+function previewTile(t){return '<button class="template-card '+(template.id===t.id?'selected':'')+'" data-template="'+esc(t.id)+'"><div class="template-preview" style="background:'+esc(t.bg)+'"><div class="paper" style="background:'+esc(t.ink)+';grid-template-columns:repeat('+ (t.shape==='grid'?2:1)+',1fr)">'+Array.from({length:Math.min(t.layout,6)},()=>'<i></i>').join('')+'</div></div><span class="template-name">'+esc(t.name)+'</span><small class="muted">'+esc(t.layout)+' shots · '+esc(t.shape)+'</small></button>'}
+function bindTemplates(){document.querySelectorAll('[data-template]').forEach(b=>b.onclick=()=>{chooseTemplate(b.dataset.template);go('booth')})}
+function dashboard(){const v=$('view');v.innerHTML='<section class="hero"><div><div class="eyebrow">KRUNID PHOTO BOOTH STUDIO</div><h1>'+tr('เก็บทุกโมเมนต์<br>ให้เป็นความทรงจำ','Capture every<br>little moment')+'</h1><p>'+tr('ถ่ายภาพ สร้างกรอบ และแชร์ความทรงจำในสตูดิโอเดียว','Capture, design and share memories in your own studio.')+'</p><button id="startHero" class="button">◉ '+tr('เริ่มถ่ายภาพ','Start photo booth')+'</button></div><div class="hero-art" aria-hidden="true"><div class="mock-camera"></div><div class="mock-strip"><div>♡</div><div>✦</div><div>☺</div><small>GOOD TIMES · KPBS</small></div></div></section><div class="section-head"><h2>'+tr('ภาพรวมกิจกรรม','Event overview')+'</h2><span class="chip">'+esc(eventNow()?.name||'')+'</span></div><div class="grid four">'+stat('▣',tr('กิจกรรม','Events'),state.events.length)+stat('◉',tr('ภาพถ่าย','Photos'),state.photos.length)+stat('▦',tr('แม่แบบ','Templates'),allTemplates().length)+stat('♡',tr('คำอวยพร','Messages'),state.guestbook.length)+'</div><div class="section-head"><h2>'+tr('แม่แบบแนะนำ','Featured templates')+'</h2><button id="allTemplates" class="small">'+tr('ดูทั้งหมด','View all')+' →</button></div><div class="template-grid">'+[templates[0],templates[15],templates[10],templates[25],templates[90]].map(previewTile).join('')+'</div><div class="section-head"><h2>'+tr('ภาพล่าสุด','Recent photos')+'</h2><button id="openGallery" class="small">'+tr('แกลเลอรี','Gallery')+'</button></div>'+ (state.photos.length?'<div class="photo-grid">'+state.photos.slice(0,4).map(photoCard).join('')+'</div>':'<div class="empty">'+tr('ยังไม่มีภาพถ่าย เริ่มถ่ายหรือทดลองด้วยภาพตัวอย่าง','No photos yet. Start the booth or try sample images.')+'</div>');action('startHero',()=>go('booth'));action('allTemplates',()=>go('templates'));action('openGallery',()=>go('gallery'));bindTemplates();bindPhotos()}
+function chooseTemplate(id){let t=allTemplates().find(t=>t.id===id);if(!t)return;template=structuredClone(t);count=t.layout;layoutShape=t.shape;caption=t.caption||eventNow()?.caption||'GOOD TIMES';layers=structuredClone(t.layers||[]);backgroundImage=t.backgroundImage||'';frameImage=t.frameImage||'';watermark=t.watermark||eventNow()?.watermark||'';gapRatio=t.gapRatio??.025;corner=t.corner??14;mat=t.mat??.06;sizeName=t.sizeName||(layoutShape==='strip'?'Photo Strip 2×6':'4×6');customSize=t.customSize||[1200,1800];orientation=t.orientation||'portrait';fit=t.fit||state.settings.fit;shots=shots.slice(0,count);selectedSlot=-1;selectedLayer=-1;history=[];redo=[]}
+function templatePage(){ $('view').innerHTML='<div class="section-head"><div><h2>'+tr('คลังแม่แบบ','Template library')+'</h2><div class="muted">'+allTemplates().length+' '+tr('แม่แบบปรับแต่งได้','editable templates')+'</div></div><button id="createTemplate" class="primary">＋ '+tr('ออกแบบเอง','Design your own')+'</button></div><div class="card row"><input id="templateSearch" placeholder="ค้นหา / Search" style="flex:1;min-width:160px"><select id="categoryFilter" style="width:auto"><option value="">ทุกหมวด / All</option>'+[...categories,'Custom'].map(x=>'<option>'+esc(x)+'</option>').join('')+'</select></div><p><span class="muted" id="templateTotal"></span></p><div class="template-grid" id="templateGrid"></div>';function draw(){let s=$('templateSearch').value.toLowerCase(), c=$('categoryFilter').value, ts=allTemplates().filter(t=>(!c||t.category===c)&&t.name.toLowerCase().includes(s));$('templateGrid').innerHTML=ts.map(previewTile).join('')||'<div class="empty">ไม่พบแม่แบบ</div>';$('templateTotal').textContent=ts.length+' templates';bindTemplates()}$('templateSearch').oninput=draw;$('categoryFilter').onchange=draw;action('createTemplate',()=>go('studio'));draw()}
+function inputField(label,id,value,type='text',extra=''){return '<label class="field">'+esc(label)+'<input id="'+id+'" type="'+type+'" value="'+esc(value)+'" '+extra+'></label>'}
+function selectField(label,id,opts,value){return '<label class="field">'+esc(label)+'<select id="'+id+'">'+opts.map(o=>{let a=Array.isArray(o)?o:[o,o];return '<option value="'+esc(a[0])+'" '+(String(a[0])===String(value)?'selected':'')+'>'+esc(a[1])+'</option>'}).join('')+'</select></label>'}
+function checkField(label,id,v){return '<label class="row"><input type="checkbox" id="'+id+'" '+(v?'checked':'')+'> '+esc(label)+'</label>'}
+function shotMarkup(){return Array.from({length:count},(_,i)=>'<button class="shot '+(selectedSlot===i?'active-option':'')+'" data-slot="'+i+'" title="ช่อง '+(i+1)+' เลือกเพื่อถ่ายซ้ำ">'+(shots[i]?'<img src="'+esc(shots[i])+'" alt="ภาพ '+(i+1)+'">':'＋')+'<span>'+(i+1)+'</span></button>').join('')}
+function booth(){const v=$('view');v.innerHTML='<div class="section-head"><div><h2>'+tr('ห้องถ่ายภาพ','Photo Booth')+'</h2><div class="muted">'+esc(eventNow()?.name||'')+' · '+esc(template.name)+'</div></div><div class="row"><button id="kioskBtn">⛶ Kiosk</button><button id="newSession">＋ '+tr('เริ่มรอบใหม่','New session')+'</button></div></div><div class="booth-grid"><div class="stack"><div class="card stack"><div class="camera-box" id="cameraBox"><div class="camera-placeholder" id="camPlaceholder"><span>◉</span>เปิดกล้องหรืออัปโหลดภาพ<br><small>Camera / Upload</small></div><video id="camera" playsinline autoplay muted hidden></video><div id="counter" class="countdown hidden"></div></div><div class="row"><button class="primary" id="camStart">◉ เปิดกล้อง</button><button id="camStop">■ ปิด</button><button id="uploadPhotos">↑ อัปโหลดภาพ</button><button id="samplePhotos">✧ ภาพตัวอย่าง</button></div><div class="formgrid">'+selectField('กล้อง','cameraDevice',[['','อัตโนมัติ / Auto']], '')+selectField('นับถอยหลัง','delay',[0,3,5,10,15],state.settings.countdown)+selectField('จำนวนภาพ','shotCount',Array.from({length:12},(_,i)=>i+1),count)+selectField('Layout','shape',[['strip','Photo Strip'],['grid','Grid'],['portrait','Portrait / Polaroid']],layoutShape)+'</div><div class="row">'+checkField('Mirror','mirror',state.settings.mirror)+checkField('เสียง','sound',state.settings.sound)+'</div><div class="row"><button class="primary" id="capture">◉ ถ่ายภาพ</button><button id="captureAll">▦ ถ่ายต่อเนื่อง</button><button id="removeShot">ลบช่องที่เลือก</button></div><div class="shots" id="shotGrid">'+shotMarkup()+'</div><div class="muted">แตะช่องเพื่อถ่ายซ้ำ • กด Space เพื่อถ่ายภาพเมื่อกล้องเปิด</div><div class="row"><button id="recordVideo">● วิดีโอ 5 วินาที</button><button id="gifExport">GIF</button><button id="boomExport">Boomerang</button></div><div id="mediaStatus" class="muted"></div></div></div><div class="stack"><div class="card stack"><div class="row space"><h3>Live Preview</h3><span class="tag" id="dimensionLabel"></span></div><div class="preview-wrap"><canvas id="preview"></canvas></div><div class="formgrid">'+selectField('แม่แบบ','boothTemplate',allTemplates().map(t=>[t.id,t.name]),template.id)+selectField('ฟิลเตอร์','filter',filterList.map((f,i)=>[i,f[0]]),filter)+selectField('ขนาด','size',Object.keys(sizes),sizeName)+selectField('แนวภาพ','orientation',[['portrait','แนวตั้ง'],['landscape','แนวนอน']],orientation)+selectField('การจัดภาพ','fit',[['cover','เต็มช่อง / ครอป'],['contain','ไม่ตัดภาพ']],fit)+inputField('ข้อความ','caption',caption)+'</div><div id="customSizeBox" class="formgrid '+(sizeName==='Custom'?'':'hidden')+'">'+inputField('กว้าง px','customW',customSize[0],'number','min="200" max="4000"')+inputField('สูง px','customH',customSize[1],'number','min="200" max="4000"')+'</div><details><summary>ปรับแสงและสี / Adjust</summary><div class="stack" style="margin-top:10px">'+inputField('ความสว่าง','brightness',brightness,'range','min="50" max="150"')+inputField('คอนทราสต์','contrast',contrast,'range','min="50" max="150"')+inputField('ความอิ่มตัว','saturation',saturation,'range','min="0" max="200"')+inputField('โทนอุ่น','warmth',warmth,'range','min="0" max="60"')+checkField('Soft focus (Beauty)','beauty',beauty)+checkField('ลบฉากเขียว (Chroma key)','keying',keying)+'</div></details><button id="goStudio">✦ ออกแบบกรอบ / Sticker</button><div class="row">'+checkField('ได้รับความยินยอมให้จัดเก็บภาพ','photoConsent',false)+'</div><div class="row"><button class="primary" id="savePhoto">บันทึกภาพ</button><button id="downloadPng">PNG</button><button id="downloadJpg">JPG</button><button id="printPhoto">พิมพ์ / PDF</button></div><div class="muted">ภาพในเครื่องไม่ถูกอัปโหลดจนกว่าจะเลือกส่งขึ้น Cloud</div></div></div></div>';
+bindBooth();drawPreview();if(stream){attachStream();listCameras()}}
+function refreshShots(){if($('shotGrid')){$('shotGrid').innerHTML=shotMarkup();bindSlots()}drawPreview()}
+function bindSlots(){document.querySelectorAll('[data-slot]').forEach(b=>b.onclick=()=>{selectedSlot=Number(b.dataset.slot);refreshShots();toast('เลือกช่อง '+(selectedSlot+1))})}
+function updateCount(n){count=Math.min(12,Math.max(1,Number(n)||1));shots=shots.slice(0,count);if(selectedSlot>=count)selectedSlot=-1}
+function bindBooth(){bindSlots();action('camStart',()=>startCamera($('cameraDevice').value));action('camStop',stopCamera);action('uploadPhotos',()=>pickFiles(async files=>{let slot=selectedSlot;for(let f of files){let data=await readImage(f);if(slot>=0){shots[slot]=data;slot++;if(slot>=count)break}else{let i=shots.findIndex(x=>!x);if(i<0)i=shots.length;if(i>=count)break;shots[i]=data}}selectedSlot=-1;refreshShots();toast('โหลดภาพแล้ว')}));action('samplePhotos',()=>{shots=Array.from({length:count},(_,i)=>sampleImage(i));selectedSlot=-1;refreshShots();toast('เพิ่มภาพตัวอย่าง (ไม่มีบุคคลจริง)')});action('capture',()=>captureOne());action('captureAll',captureAll);action('removeShot',()=>{if(selectedSlot<0)return toast('เลือกช่องก่อน');shots[selectedSlot]=null;refreshShots()});action('newSession',()=>{if(shots.some(Boolean)&&!confirm('ล้างภาพรอบนี้?'))return;shots=[];selectedSlot=-1;refreshShots()});action('kioskBtn',toggleKiosk);action('goStudio',()=>go('studio'));action('savePhoto',savePhoto);action('downloadPng',()=>downloadComposition('png'));action('downloadJpg',()=>downloadComposition('jpeg'));action('printPhoto',async()=>printImage(await compositionData('png'),sizeName));action('recordVideo',recordVideo);action('gifExport',()=>exportAnimation(false));action('boomExport',()=>exportAnimation(true));$('cameraDevice').onchange=()=>{if(stream)startCamera($('cameraDevice').value).catch(e=>toast(e.message))};$('delay').onchange=()=>{state.settings.countdown=Number($('delay').value)};$('mirror').onchange=()=>{state.settings.mirror=$('mirror').checked;attachStream()};$('sound').onchange=()=>state.settings.sound=$('sound').checked;$('shotCount').onchange=()=>{updateCount($('shotCount').value);refreshShots()};$('shape').onchange=()=>{layoutShape=$('shape').value;refreshShots()};$('boothTemplate').onchange=()=>{chooseTemplate($('boothTemplate').value);booth()};for(let [id,fn] of Object.entries({filter:v=>filter=+v,size:v=>{sizeName=v;$('customSizeBox').classList.toggle('hidden',v!=='Custom')},orientation:v=>orientation=v,fit:v=>fit=v,caption:v=>caption=v,customW:v=>customSize[0]=clampSize(v),customH:v=>customSize[1]=clampSize(v),brightness:v=>brightness=+v,contrast:v=>contrast=+v,saturation:v=>saturation=+v,warmth:v=>warmth=+v})){$(id).oninput=()=>{fn($(id).value);drawPreview()}}$('beauty').onchange=()=>{beauty=$('beauty').checked;drawPreview()};$('keying').onchange=()=>{keying=$('keying').checked;drawPreview()}}
+function clampSize(v){return Math.max(200,Math.min(4000,Math.round(+v||1200)))}
+function sampleImage(i){let c=document.createElement('canvas');c.width=800;c.height=600;let x=c.getContext('2d'), p=palettes[i%palettes.length],g=x.createLinearGradient(0,0,800,600);g.addColorStop(0,p[0]);g.addColorStop(1,p[1]);x.fillStyle=g;x.fillRect(0,0,800,600);x.fillStyle='#ffffff75';for(let k=0;k<5;k++){x.beginPath();x.arc(120+k*155,150+Math.sin(k+i)*70,65,0,7);x.fill()}x.fillStyle='#ffffff';x.font='bold 68px system-ui';x.textAlign='center';x.fillText('DEMO '+(i+1),400,330);x.font='25px system-ui';x.fillText('KRUNID PHOTO BOOTH STUDIO',400,390);return c.toDataURL('image/jpeg',.86)}
+async function readImage(file){if(!file.type.startsWith('image/'))throw Error('ต้องเป็นไฟล์ภาพ');if(file.size>30*1024*1024)throw Error('ภาพใหญ่เกิน 30 MB');const data=await new Promise((res,rej)=>{let r=new FileReader();r.onload=()=>res(r.result);r.onerror=()=>rej(r.error);r.readAsDataURL(file)});let img=await loadImage(data);let scale=Math.min(1,2200/Math.max(img.width,img.height));let c=document.createElement('canvas');c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext('2d').drawImage(img,0,0,c.width,c.height);return c.toDataURL(file.type==='image/png'?'image/png':'image/jpeg',.91)}
+function pickFiles(fn,accept='image/*',multiple=true){uploadHandler=fn;$('fileInput').accept=accept;$('fileInput').multiple=multiple;$('fileInput').value='';$('fileInput').click()}
+async function loadImage(src){return new Promise((res,rej)=>{let im=new Image();im.onload=()=>res(im);im.onerror=()=>rej(Error('เปิดภาพไม่ได้'));im.src=src})}
+async function startCamera(id=''){if(captureBusy||recorder?.state==='recording')return toast('กำลังบันทึกอยู่');if(!navigator.mediaDevices?.getUserMedia)throw Error('เปิดผ่าน HTTPS หรือ localhost และอนุญาตกล้อง');stopCamera();stream=await navigator.mediaDevices.getUserMedia({video:id?{deviceId:{exact:id},width:{ideal:1920},height:{ideal:1080}}:{facingMode:'user',width:{ideal:1920},height:{ideal:1080}},audio:false});attachStream();await listCameras();toast('เปิดกล้องแล้ว')}
+function attachStream(){let v=$('camera');if(!v)return;v.classList.toggle('mirror',state.settings.mirror);if(stream){v.srcObject=stream;v.hidden=false;$('camPlaceholder').hidden=true;v.play().catch(()=>{})}else{v.srcObject=null;v.hidden=true;$('camPlaceholder').hidden=false}}
+function stopCamera(){if(recorder?.state==='recording')recorder.stop();if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}attachStream()}
+async function listCameras(){if(!$('cameraDevice')||!navigator.mediaDevices?.enumerateDevices)return;let old=stream?.getVideoTracks()[0]?.getSettings().deviceId||'';let ds=await navigator.mediaDevices.enumerateDevices();$('cameraDevice').innerHTML='<option value="">อัตโนมัติ / Auto</option>'+ds.filter(d=>d.kind==='videoinput').map((d,i)=>'<option value="'+esc(d.deviceId)+'">'+esc(d.label||'Camera '+(i+1))+'</option>').join('');$('cameraDevice').value=old}
+let soundContext;function beep(){if(!state.settings.sound)return;try{soundContext ||=new (window.AudioContext||window.webkitAudioContext)();soundContext.resume();let osc=soundContext.createOscillator(), gain=soundContext.createGain();osc.frequency.value=720;gain.gain.value=.045;osc.connect(gain).connect(soundContext.destination);osc.start();osc.stop(soundContext.currentTime+.12)}catch{}}
+async function countdown(){let c=$('counter');if(!c)throw Error('ออกจากหน้าถ่ายภาพแล้ว');for(let i=state.settings.countdown;i>0;i--){if(!stream||page!=='booth')throw Error('ยกเลิกการถ่ายภาพ');c.classList.remove('hidden');c.textContent=i;beep();await wait(1000)}c.classList.add('hidden')}
+function snapshot(){let v=$('camera');if(!v||!stream||!v.videoWidth)throw Error('เปิดกล้องและรอสักครู่');let c=document.createElement('canvas');c.width=v.videoWidth;c.height=v.videoHeight;let ctx=c.getContext('2d');if(state.settings.mirror){ctx.translate(c.width,0);ctx.scale(-1,1)}ctx.drawImage(v,0,0,c.width,c.height);let box=$('cameraBox');box.classList.remove('flash');void box.offsetWidth;box.classList.add('flash');beep();return c.toDataURL('image/jpeg',.94)}
+async function captureOne(){if(captureBusy)return;let slot=selectedSlot>=0?selectedSlot:Array.from({length:count},(_,i)=>i).find(i=>!shots[i]);if(slot===undefined)return toast('ครบแล้ว เลือกช่องเพื่อถ่ายซ้ำ');if(!stream)throw Error('กรุณาเปิดกล้อง');captureBusy=true;try{await countdown();shots[slot]=snapshot();selectedSlot=-1;refreshShots();toast('ถ่ายช่อง '+(slot+1)+' แล้ว')}finally{captureBusy=false;$('counter')?.classList.add('hidden')}}
+async function captureAll(){if(captureBusy)return;if(!stream)throw Error('กรุณาเปิดกล้อง');captureBusy=true;try{for(let i=0;i<count;i++){if(shots[i])continue;await countdown();shots[i]=snapshot();refreshShots();await wait(350)}toast('ถ่ายครบแล้ว')}finally{captureBusy=false;$('counter')?.classList.add('hidden')}}
+function dims(){let d=sizeName==='Custom'?customSize:sizes[sizeName]||sizes['4×6'];let [w,h]=d;if(orientation==='landscape'&&h>w||orientation==='portrait'&&w>h)[w,h]=[h,w];return [w,h]}
+function cellRects(w,h){let pad=Math.min(w,h)*mat, g=Math.min(w,h)*gapRatio, top=pad, bottom=h*.11+pad, cols=layoutShape==='grid'?Math.ceil(Math.sqrt(count*w/h)):1;cols=Math.max(1,Math.min(count,cols));if(layoutShape==='portrait'&&count>3)cols=2;let rows=Math.ceil(count/cols);let cw=(w-pad*2-(cols-1)*g)/cols,ch=(h-top-bottom-(rows-1)*g)/rows;return Array.from({length:count},(_,i)=>({x:pad+(i%cols)*(cw+g),y:top+Math.floor(i/cols)*(ch+g),w:cw,h:ch}))}
+function imageFit(ctx,im,r,mode){let s=mode==='contain'?Math.min(r.w/im.width,r.h/im.height):Math.max(r.w/im.width,r.h/im.height),dw=im.width*s,dh=im.height*s;ctx.drawImage(im,r.x+(r.w-dw)/2,r.y+(r.h-dh)/2,dw,dh)}
+function rounded(ctx,r,rad){ctx.beginPath();if(ctx.roundRect)ctx.roundRect(r.x,r.y,r.w,r.h,Math.min(rad,r.w/2,r.h/2));else ctx.rect(r.x,r.y,r.w,r.h)}
+async function keyed(im){let c=document.createElement('canvas');c.width=im.width;c.height=im.height;let x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0);let d=x.getImageData(0,0,c.width,c.height);for(let i=0;i<d.data.length;i+=4){let [r,g,b]=[d.data[i],d.data[i+1],d.data[i+2]];if(g>r*1.3&&g>b*1.3&&g>85)d.data[i+3]=0}x.putImageData(d,0,0);return c}
+async function compose(scale=1,placeholders=false){let [W,H]=dims(), c=document.createElement('canvas');c.width=Math.max(1,Math.round(W*scale));c.height=Math.max(1,Math.round(H*scale));let x=c.getContext('2d');x.scale(c.width/W,c.height/H);x.fillStyle=template.bg||'#fff';x.fillRect(0,0,W,H);if(backgroundImage){let im=await loadImage(backgroundImage);imageFit(x,im,{x:0,y:0,w:W,h:H},'cover')}let rects=cellRects(W,H);for(let i=0;i<rects.length;i++){let r=rects[i];x.save();rounded(x,r,corner*Math.min(W,H)/600);x.clip();x.fillStyle='#ffffff99';x.fillRect(r.x,r.y,r.w,r.h);if(shots[i]){let im=await loadImage(shots[i]);if(keying)im=await keyed(im);let f=filterList[filter][1];x.filter=(f==='none'?'':f+' ')+'brightness('+brightness+'%) contrast('+contrast+'%) saturate('+saturation+'%) sepia('+warmth+'%)'+(beauty?' blur(0.65px)':'');if(!keying&&fit==='contain')x.fillStyle='#f9f9f9',x.fillRect(r.x,r.y,r.w,r.h);imageFit(x,im,r,fit);x.filter='none'}else if(placeholders){x.fillStyle=template.ink+'55';x.font='bold '+Math.max(12,W*.045)+'px sans-serif';x.textAlign='center';x.fillText('PHOTO '+(i+1),r.x+r.w/2,r.y+r.h/2)}x.restore()}
+let accent=template.ink||'#224a3e';if(template.style===1||template.style===3){x.strokeStyle=accent;x.lineWidth=Math.max(2,W*.006);x.strokeRect(W*.025,H*.012,W*.95,H*.976)}if(template.style===2||template.style===4){x.fillStyle=accent;x.beginPath();x.arc(W*.1,H*.94,W*.023,0,7);x.arc(W*.9,H*.94,W*.023,0,7);x.fill()}x.fillStyle=accent;x.textAlign='center';x.font='bold '+Math.min(W*.055,H*.038)+'px Tahoma, sans-serif';x.fillText(caption,W/2,H*.945,W*.87);x.font=Math.min(W*.021,H*.018)+'px Tahoma, sans-serif';x.fillText(watermark||eventNow()?.name||'KPBS',W/2,H*.972,W*.85);
+if(eventNow()?.logo){let im=await loadImage(eventNow().logo);imageFit(x,im,{x:W*.04,y:H*.905,w:W*.12,h:H*.065},'contain')}
+if(frameImage){let im=await loadImage(frameImage);x.drawImage(im,0,0,W,H)}
+for(let l of layers){if(l.hidden)continue;x.save();x.translate(l.x*W,l.y*H);x.rotate((l.rotation||0)*Math.PI/180);x.globalAlpha=l.opacity??1;if(l.type==='image'){let im=await loadImage(l.data);let width=l.size*W,height=width*im.height/im.width;x.drawImage(im,-width/2,-height/2,width,height)}else{x.fillStyle=l.color||accent;x.textAlign='center';x.textBaseline='middle';x.font=(l.bold?'bold ':'')+(l.size*W)+'px '+(l.font||'Tahoma, sans-serif');x.fillText(l.text||'',0,0,W*.96)}x.restore()}return c}
+async function drawPreview(){let target=$('preview')||$('studioPreview');if(!target)return;let ticket=++outputRevision;try{let [w,h]=dims(),c=await compose(Math.min(1,750/Math.max(w,h)),true);if(ticket!==outputRevision||!target.isConnected)return;target.width=c.width;target.height=c.height;target.getContext('2d').drawImage(c,0,0);if($('dimensionLabel'))$('dimensionLabel').textContent=w+' × '+h+' px'}catch(e){console.error(e);toast('วาดตัวอย่างไม่สำเร็จ: '+e.message)}}
+function ensureShots(){if(!shots.some(Boolean))throw Error('ถ่ายหรืออัปโหลดภาพก่อน');if(Array.from({length:count},(_,i)=>shots[i]).some(x=>!x))throw Error('กรุณาใส่ภาพให้ครบทุกช่อง')}
+async function compositionData(type='png'){ensureShots();let c=await compose(1,false);return c.toDataURL('image/'+type,.93)}
+function downloadData(data,name){let a=document.createElement('a');a.href=data;a.download=name;document.body.append(a);a.click();a.remove()}
+function downloadBlob(blob,name){let u=URL.createObjectURL(blob);downloadData(u,name);setTimeout(()=>URL.revokeObjectURL(u),30000)}
+async function downloadComposition(type){let data=await compositionData(type);downloadData(data,'KPBS-'+Date.now()+'.'+(type==='jpeg'?'jpg':'png'));toast('ส่งออกภาพแล้ว')}
+async function savePhoto(){ensureShots();if((eventNow()?.consent||state.settings.consent)&&!$('photoConsent')?.checked)throw Error('โปรดยืนยันความยินยอมก่อนบันทึก');let limit=Number(eventNow()?.limit||state.settings.limit||0);if(limit&&localPhotos().length>=limit)throw Error('ครบจำนวนภาพที่กำหนดสำหรับกิจกรรม');let data=await compositionData('jpeg');let p={id:uid(),event:eventNow().id,date:now(),data,kind:'image',size:sizeName,consent:true,template:template.name};state.photos.unshift(p);log('SAVE_PHOTO',p.id);await persist();toast('บันทึกลงแกลเลอรีแล้ว');if($('photoConsent'))$('photoConsent').checked=false}
+function toggleKiosk(){let app=$('app'),on=!app.classList.contains('kiosk');app.classList.toggle('kiosk',on);if(on)document.documentElement.requestFullscreen?.().catch(()=>{});else document.exitFullscreen?.().catch(()=>{});toast(on?'Kiosk Mode · กด Esc หรือปุ่ม Kiosk เพื่อออก':'ออกจาก Kiosk')}
+function printImage(data,size){modal('<h2>พิมพ์ภาพ / Save PDF</h2><div class="stack" style="margin-top:16px">'+selectField('กระดาษ','paper',[['A4','A4'],['A5','A5'],['4in 6in','4 × 6 นิ้ว'],['5in 7in','5 × 7 นิ้ว'],['2in 6in','2 × 6 นิ้ว']], 'A4')+inputField('จำนวนภาพต่อหน้า','copies',state.settings.printCopies,'number','min="1" max="12"')+checkField('เส้นไกด์ตัด','cutGuide',true)+checkField('ขนาดจริงตาม 300 PPI (ปิดเพื่อพอดีกระดาษ)','actualSize',false)+'<button id="doPrint" class="primary">เปิดหน้าพิมพ์</button><div class="muted">เลือก Save as PDF หรือเครื่องพิมพ์จากหน้าต่างของเบราว์เซอร์</div></div>');action('doPrint',async()=>{let n=Math.min(12,Math.max(1,+$('copies').value||1)),paper=$('paper').value,guide=$('cutGuide').checked,actual=$('actualSize').checked;let im=await loadImage(data),wmm=im.width/300*25.4,hmm=im.height/300*25.4,pw=paper==='A4'?200:paper==='A5'?138:paper.startsWith('4')?91.6:paper.startsWith('5')?117:40.8,cols=actual?Math.max(1,Math.min(n,Math.floor((pw+2)/(wmm+2)))):(n>1?Math.ceil(Math.sqrt(n)):1);state.settings.printCopies=n;let style=document.createElement('style');style.id='printStyle';style.textContent='@page{size:'+paper+';margin:5mm} @media print{#printArea{display:grid!important;grid-template-columns:repeat('+cols+',1fr);gap:2mm;align-content:start}#printArea img{'+(actual?'width:'+wmm.toFixed(2)+'mm;height:'+hmm.toFixed(2)+'mm;max-width:none;':'width:100%;max-height:'+(n===1?'95vh':'46vh')+';')+'break-inside:avoid;'+(guide?'border:1px dashed #888;':'')+'box-sizing:border-box;object-fit:contain}}';$('printStyle')?.remove();$('printArea')?.remove();document.head.append(style);let d=document.createElement('div');d.id='printArea';d.style.display='none';for(let i=0;i<n;i++){let im=new Image();im.src=data;d.append(im)}document.body.append(d);state.prints.unshift({id:uid(),event:eventNow().id,date:now(),copies:n,size,paper});log('PRINT_REQUEST',String(n));await persist();closeModal();await wait(200);window.print()})}
+async function recordVideo(){if(!stream)throw Error('เปิดกล้องก่อน');if(!window.MediaRecorder)throw Error('อุปกรณ์ไม่รองรับ MediaRecorder');if(recorder?.state==='recording')return toast('กำลังบันทึก');recordChunks=[];let mime=['video/webm;codecs=vp8','video/webm','video/mp4'].find(t=>MediaRecorder.isTypeSupported(t));recorder=new MediaRecorder(stream,mime?{mimeType:mime}:{});recorder.ondataavailable=e=>{if(e.data.size)recordChunks.push(e.data)};recorder.onstop=()=>{let b=new Blob(recordChunks,{type:recorder.mimeType});let ext=b.type.includes('mp4')?'mp4':'webm';downloadBlob(b,'KPBS-video-'+Date.now()+'.'+ext);lastMedia=b;if($('mediaStatus'))$('mediaStatus').textContent='วิดีโอบันทึกแล้ว';toast('ดาวน์โหลดวิดีโอแล้ว')};recorder.start();if($('mediaStatus'))$('mediaStatus').textContent='กำลังบันทึก 5 วินาที…';setTimeout(()=>{if(recorder?.state==='recording')recorder.stop()},5000)}
+function studioSnapshot(){return JSON.stringify({template,caption,backgroundImage,frameImage,watermark,gapRatio,corner,mat,layers,count,layoutShape,sizeName,customSize,orientation,fit})}
+function restoreStudio(s){let o=JSON.parse(s);({template,caption,backgroundImage,frameImage,watermark,gapRatio,corner,mat,layers,count,layoutShape,sizeName,customSize,orientation,fit}=o);selectedLayer=-1}
+function checkpoint(){history.push(studioSnapshot());if(history.length>30)history.shift();redo=[]}
+function studio(){ $('view').innerHTML='<div class="section-head"><div><h2>Frame Design Studio</h2><span class="muted">กรอบภาพ · ข้อความ · สติกเกอร์ · เลเยอร์</span></div><div class="row"><button id="undo">↶ Undo</button><button id="redo">↷ Redo</button><button class="primary" id="applyStudio">ใช้กรอบนี้ →</button></div></div><div class="booth-grid"><div class="card stack"><div class="preview-wrap"><canvas id="studioPreview"></canvas></div><div class="muted">ลากองค์ประกอบที่เลือกบนภาพเพื่อเปลี่ยนตำแหน่ง</div><div class="row"><button id="studioSample">✧ ภาพตัวอย่าง</button><button id="clearSample">ล้างภาพ</button><button id="saveTemplate" class="primary">บันทึกแม่แบบ</button><button id="duplicateTemplate">ทำสำเนา</button><button id="exportTemplate">Export JSON</button><button id="importTemplate">Import JSON</button></div></div><div class="stack"><div class="card stack"><h3>กรอบและพื้นหลัง</h3><div class="formgrid">'+inputField('สีพื้น','bgColor',/^#[a-f0-9]{6}$/i.test(template.bg)?template.bg:'#ffffff','color')+inputField('สีข้อความ','inkColor',/^#[a-f0-9]{6}$/i.test(template.ink)?template.ink:'#153b34','color')+inputField('ข้อความส่วนท้าย','studioCaption',caption)+inputField('ลายน้ำ','watermark',watermark)+selectField('จำนวนภาพ','studioCount',Array.from({length:12},(_,i)=>i+1),count)+selectField('ตำแหน่งภาพ','studioShape',['strip','grid','portrait'],layoutShape)+selectField('ขนาด','studioSize',Object.keys(sizes),sizeName)+selectField('แนวภาพ','studioOrient',['portrait','landscape'],orientation)+inputField('ระยะขอบ','studioMat',Math.round(mat*100),'range','min="2" max="15"')+inputField('ช่องว่าง','studioGap',Math.round(gapRatio*1000),'range','min="0" max="70"')+inputField('มุมโค้ง','studioCorner',corner,'range','min="0" max="50"')+'</div><div class="row"><button id="uploadBackground">↑ พื้นหลัง</button><button id="uploadFrame">↑ กรอบ PNG</button><button id="clearAssets">ลบพื้นหลัง / กรอบ</button></div></div><div class="card stack"><h3>เลเยอร์</h3><div class="row"><button id="addText">＋ ข้อความ</button><button id="addImage">＋ รูป / โลโก้</button><button id="addSticker">＋ สติกเกอร์</button></div><div id="layerList" class="stack asset-list"></div><div id="layerEdit"></div></div></div></div>';
+const changes={bgColor:v=>template.bg=v,inkColor:v=>template.ink=v,studioCaption:v=>caption=v,watermark:v=>watermark=v,studioCount:v=>updateCount(v),studioShape:v=>layoutShape=v,studioSize:v=>sizeName=v,studioOrient:v=>orientation=v,studioMat:v=>mat=+v/100,studioGap:v=>gapRatio=+v/1000,studioCorner:v=>corner=+v};for(let [id,fn] of Object.entries(changes)){$(id).onchange=()=>{checkpoint();fn($(id).value);drawPreview()}}action('undo',()=>{if(!history.length)return toast('ไม่มีรายการ');redo.push(studioSnapshot());restoreStudio(history.pop());studio()});action('redo',()=>{if(!redo.length)return toast('ไม่มีรายการ');history.push(studioSnapshot());restoreStudio(redo.pop());studio()});action('applyStudio',()=>go('booth'));action('studioSample',()=>{shots=Array.from({length:count},(_,i)=>sampleImage(i));drawPreview()});action('clearSample',()=>{shots=[];drawPreview()});action('uploadBackground',()=>pickFiles(async f=>{checkpoint();backgroundImage=await readImage(f[0]);drawPreview()},'image/*',false));action('uploadFrame',()=>pickFiles(async f=>{checkpoint();frameImage=await readImage(f[0]);drawPreview()},'image/png',false));action('clearAssets',()=>{checkpoint();backgroundImage='';frameImage='';drawPreview()});action('addText',()=>{checkpoint();layers.push({type:'text',text:'ข้อความของคุณ',x:.5,y:.5,size:.055,color:template.ink,rotation:0,opacity:1,font:'Tahoma',bold:true});selectedLayer=layers.length-1;editLayers()});action('addSticker',()=>modal('<h2>สติกเกอร์</h2><div class="template-grid" style="margin-top:18px">'+['♡','✦','✿','★','☺','🎉','🌸','🎓','🎂','🌟','🎀','🐾','❤️','✨','🎄','🌈','☀','🌙'].map(s=>'<button class="sticker" data-sticker="'+s+'" style="font-size:25px">'+s+'</button>').join('')+'</div>'));$('modalBody').onclick=e=>{if(e.target.dataset.sticker){checkpoint();layers.push({type:'text',text:e.target.dataset.sticker,x:.5,y:.5,size:.11,color:template.ink,rotation:0,opacity:1,font:'sans-serif'});selectedLayer=layers.length-1;closeModal();editLayers()}};action('addImage',()=>pickFiles(async f=>{checkpoint();layers.push({type:'image',data:await readImage(f[0]),x:.5,y:.5,size:.25,rotation:0,opacity:1});selectedLayer=layers.length-1;editLayers()},'image/*',false));action('saveTemplate',()=>saveTemplate(false));action('duplicateTemplate',()=>saveTemplate(true));action('exportTemplate',()=>downloadBlob(new Blob([JSON.stringify(currentTemplate(),null,2)],{type:'application/json'}),'KPBS-template.json'));action('importTemplate',()=>pickFiles(async f=>{let t=validateTemplate(JSON.parse(await f[0].text()));state.custom.push(t);await persist();chooseTemplate(t.id);studio();toast('นำเข้าแม่แบบแล้ว')},'application/json,.json',false));editLayers();let canvas=$('studioPreview'),drag=null;canvas.onpointerdown=e=>{let l=layers[selectedLayer];if(!l||l.locked)return;checkpoint();drag=l;canvas.setPointerCapture(e.pointerId)};canvas.onpointermove=e=>{if(!drag)return;let r=canvas.getBoundingClientRect();drag.x=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));drag.y=Math.max(0,Math.min(1,(e.clientY-r.top)/r.height));drawPreview()};canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;editLayers()};drawPreview()}
+function editLayers(){let list=$('layerList');if(!list)return;list.innerHTML=layers.map((l,i)=>'<div class="layer-row"><button class="'+(selectedLayer===i?'active-option':'')+'" data-layer="'+i+'">'+esc(l.type==='image'?'รูปภาพ':l.text||'ข้อความ')+(l.locked?' 🔒':'')+'</button><button data-up="'+i+'" title="เลื่อนด้านหน้า">↑</button><button data-del="'+i+'" title="ลบ">×</button></div>').join('')||'<div class="muted">ยังไม่มีเลเยอร์</div>';list.querySelectorAll('[data-layer]').forEach(b=>b.onclick=()=>{selectedLayer=+b.dataset.layer;editLayers()});list.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{let i=+b.dataset.up;if(i<layers.length-1){checkpoint();[layers[i],layers[i+1]]=[layers[i+1],layers[i]];selectedLayer=i+1;editLayers()}});list.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{checkpoint();layers.splice(+b.dataset.del,1);selectedLayer=-1;editLayers()});let l=layers[selectedLayer],ed=$('layerEdit');ed.innerHTML=l?'<div class="stack">'+(l.type==='text'?inputField('ข้อความ','layerText',l.text)+selectField('Font','layerFont',['Tahoma','Arial','Georgia','sans-serif','serif','monospace'],l.font||'Tahoma')+inputField('สี','layerColor',l.color||'#153b34','color')+checkField('ตัวหนา','layerBold',l.bold):'')+inputField('ขนาด','layerSize',Math.round(l.size*100),'range','min="1" max="90"')+inputField('หมุน','layerRotation',l.rotation||0,'range','min="-180" max="180"')+inputField('ความโปร่งใส','layerOpacity',Math.round((l.opacity??1)*100),'range','min="0" max="100"')+checkField('ล็อกตำแหน่ง','layerLock',l.locked)+checkField('ซ่อน','layerHidden',l.hidden)+'</div>':'';if(l){for(let [id,key,conv] of [['layerText','text',String],['layerFont','font',String],['layerColor','color',String],['layerSize','size',v=>+v/100],['layerRotation','rotation',Number],['layerOpacity','opacity',v=>+v/100]])if($(id))$(id).onchange=()=>{checkpoint();l[key]=conv($(id).value);drawPreview()};for(let [id,key] of [['layerLock','locked'],['layerHidden','hidden'],['layerBold','bold']])if($(id))$(id).onchange=()=>{checkpoint();l[key]=$(id).checked;editLayers()}}drawPreview()}
+function currentTemplate(){return {id:template.id,name:template.name,category:'Custom',bg:template.bg,ink:template.ink,layout:count,shape:layoutShape,style:template.style||0,caption,layers:structuredClone(layers),backgroundImage,frameImage,watermark,gapRatio,corner,mat,sizeName,customSize,orientation,fit}}
+function validateTemplate(t){if(!t||typeof t.name!=='string'||!/^#[0-9a-f]{6}$/i.test(t.bg)||!/^#[0-9a-f]{6}$/i.test(t.ink)||!Number.isInteger(t.layout)||t.layout<1||t.layout>12||!['strip','grid','portrait'].includes(t.shape))throw Error('รูปแบบแม่แบบไม่ถูกต้อง');let cleanData=v=>typeof v==='string'&&/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(v)?v:'';return {...t,id:uid(),category:'Custom',name:t.name.slice(0,100),backgroundImage:cleanData(t.backgroundImage),frameImage:cleanData(t.frameImage),sizeName:Object.hasOwn(sizes,t.sizeName)?t.sizeName:'4×6',customSize:[clampSize(t.customSize?.[0]),clampSize(t.customSize?.[1])],mat:Math.max(.02,Math.min(.15,+t.mat||.06)),gapRatio:Math.max(0,Math.min(.07,+t.gapRatio||0)),corner:Math.max(0,Math.min(50,+t.corner||0)),layers:(Array.isArray(t.layers)?t.layers:[]).slice(0,50).filter(l=>['text','image'].includes(l.type)).map(l=>({...l,text:String(l.text||'').slice(0,200),data:cleanData(l.data),x:Math.max(0,Math.min(1,+l.x||0)),y:Math.max(0,Math.min(1,+l.y||0)),size:Math.max(.01,Math.min(.9,+l.size||.1)),rotation:Math.max(-180,Math.min(180,+l.rotation||0)),opacity:Math.max(0,Math.min(1,l.opacity??1)),font:['Tahoma','Arial','Georgia','sans-serif','serif','monospace'].includes(l.font)?l.font:'Tahoma',color:/^#[0-9a-f]{6}$/i.test(l.color)?l.color:'#153b34'})).filter(l=>l.type!=='image'||l.data)}}
+async function saveTemplate(copy){let name=prompt('ชื่อแม่แบบ',copy?template.name+' Copy':template.name);if(!name?.trim())return;let t=currentTemplate();t.name=name.trim().slice(0,100);let i=!copy?state.custom.findIndex(x=>x.id===template.id):-1;if(i>=0)state.custom[i]=t;else{t.id=uid();state.custom.push(t)}template.id=t.id;template.name=t.name;log('TEMPLATE_SAVE',t.id);await persist();toast('บันทึกแม่แบบแล้ว')}
+function events(){let v=$('view');v.innerHTML='<div class="section-head"><h2>กิจกรรม / Events</h2><button class="primary" id="newEvent">＋ สร้างกิจกรรม</button></div><div class="grid two">'+state.events.map(e=>'<div class="card stack"><div class="row space"><h3>'+esc(e.name)+'</h3>'+(e.id===eventNow()?.id?'<span class="chip">ใช้งานอยู่</span>':'')+'</div><div class="muted">'+esc(e.date||'')+' · '+esc(e.place||'ไม่ระบุสถานที่')+'</div><div>'+state.photos.filter(p=>p.event===e.id).length+' ภาพ · '+esc(e.organizer||'')+'</div><div class="row"><button class="primary" data-use-event="'+esc(e.id)+'">เลือกกิจกรรม</button><button data-edit-event="'+esc(e.id)+'">แก้ไข</button><button class="danger" data-del-event="'+esc(e.id)+'">ลบ</button></div></div>').join('')+'</div>';action('newEvent',()=>eventForm());document.querySelectorAll('[data-use-event]').forEach(b=>b.onclick=async()=>{state.settings.event=b.dataset.useEvent;chooseTemplate(eventNow().template||'T001');caption=eventNow().caption||caption;watermark=eventNow().watermark||watermark;shots=[];await persist();render();toast('เปลี่ยนกิจกรรมแล้ว')});document.querySelectorAll('[data-edit-event]').forEach(b=>b.onclick=()=>eventForm(state.events.find(e=>e.id===b.dataset.editEvent)));document.querySelectorAll('[data-del-event]').forEach(b=>b.onclick=async()=>{let id=b.dataset.delEvent;if(state.events.length===1)return toast('ต้องมีอย่างน้อยหนึ่งกิจกรรม');if(state.photos.some(p=>p.event===id)||state.guestbook.some(p=>p.event===id))return toast('ลบภาพและคำอวยพรก่อนลบกิจกรรม');if(!confirm('ลบกิจกรรมนี้?'))return;state.events=state.events.filter(e=>e.id!==id);if(state.settings.event===id)state.settings.event=state.events[0].id;await persist();render()})}
+function eventForm(e={id:uid(),name:'',date:new Date().toISOString().slice(0,10),place:'',organizer:'',caption:'GOOD TIMES',template:'T001',limit:0,days:7,logo:'',watermark:'',consent:true}){let logo=e.logo||'';modal('<h2>รายละเอียดกิจกรรม</h2><div class="stack" style="margin-top:18px"><div class="formgrid">'+inputField('ชื่อกิจกรรม','eventName',e.name)+inputField('วันที่','eventDate',e.date,'date')+inputField('สถานที่','eventPlace',e.place)+inputField('ผู้จัดงาน','eventOrganizer',e.organizer)+inputField('ข้อความ','eventCaption',e.caption)+inputField('ลายน้ำ','eventWatermark',e.watermark)+selectField('แม่แบบ','eventTemplate',allTemplates().map(t=>[t.id,t.name]),e.template)+inputField('จำกัดภาพต่อกิจกรรม (0 = ไม่จำกัด)','eventLimit',e.limit,'number','min="0"')+inputField('ลิงก์ดาวน์โหลดหมดอายุ (วัน)','eventDays',e.days,'number','min="1" max="30"')+'</div>'+checkField('ขอความยินยอมก่อนบันทึก','eventConsent',e.consent)+'<div class="row"><button id="eventLogo">↑ โลโก้</button><button id="removeLogo">ลบโลโก้</button><span id="logoStatus" class="muted">'+(logo?'มีโลโก้':'ยังไม่มีโลโก้')+'</span></div><button id="saveEvent" class="primary">บันทึกกิจกรรม</button></div>');action('eventLogo',()=>pickFiles(async f=>{logo=await readImage(f[0]);$('logoStatus').textContent='มีโลโก้แล้ว'},'image/*',false));action('removeLogo',()=>{logo='';$('logoStatus').textContent='ยังไม่มีโลโก้'});action('saveEvent',async()=>{let name=$('eventName').value.trim();if(!name)throw Error('กรอกชื่อกิจกรรม');let r={id:e.id,name,date:$('eventDate').value,place:$('eventPlace').value,organizer:$('eventOrganizer').value,caption:$('eventCaption').value,watermark:$('eventWatermark').value,template:$('eventTemplate').value,limit:Math.max(0,+$('eventLimit').value||0),days:Math.min(30,Math.max(1,+$('eventDays').value||7)),logo,consent:$('eventConsent').checked};let i=state.events.findIndex(x=>x.id===e.id);if(i<0)state.events.push(r);else state.events[i]=r;if(state.settings.event===r.id){caption=r.caption;watermark=r.watermark}log('EVENT_SAVE',r.name);await persist();closeModal();render()})}
+function photoCard(p){return '<article class="photo-card"><img src="'+esc(p.data)+'" alt="ภาพจากกิจกรรม"><div class="row space"><span class="muted">'+esc(fmt(p.date))+'</span>'+(p.cloudId?'<span class="tag">Cloud</span>':'')+'</div><div class="row"><button data-view-photo="'+esc(p.id)+'">ดู</button><button data-download-photo="'+esc(p.id)+'">↓ JPG</button><button data-print-photo="'+esc(p.id)+'">พิมพ์</button><button data-cloud-upload="'+esc(p.id)+'">☁</button><button data-share-photo="'+esc(p.id)+'">QR</button><button class="danger" data-delete-photo="'+esc(p.id)+'">×</button></div></article>'}
+function gallery(){let ps=localPhotos();$('view').innerHTML='<div class="section-head"><div><h2>แกลเลอรี / Gallery</h2><span class="muted">'+esc(eventNow()?.name)+' · '+ps.length+' ภาพ</span></div><div class="row"><button id="zipPhotos">↓ ZIP</button><button id="cloudGallery">☁ Cloud</button><button class="primary" id="galleryBooth">＋ ถ่ายภาพ</button></div></div>'+(ps.length?'<div class="photo-grid">'+ps.map(photoCard).join('')+'</div>':'<div class="empty">ยังไม่มีภาพในกิจกรรมนี้</div>');action('galleryBooth',()=>go('booth'));action('zipPhotos',()=>zipPhotos(ps));action('cloudGallery',cloudGallery);bindPhotos()}
+function bindPhotos(){let get=id=>state.photos.find(p=>p.id===id);document.querySelectorAll('[data-cloud-upload]').forEach(b=>b.onclick=async()=>{try{let p=get(b.dataset.cloudUpload);if(!cloudToken)throw Error('เชื่อมต่อ Cloud ใน Settings ก่อน');if(p.cloudId)return toast('ภาพนี้เคยส่งขึ้น Cloud แล้ว');if(!confirm('ส่งภาพนี้ขึ้น Drive แบบส่วนตัว? ต้องได้รับความยินยอมจากผู้ถ่ายภาพ'))return;let r=await cloud('uploadPhoto',{event:p.event,data:p.data,consent:true});p.cloudId=r.id;await persist();render();toast('จัดเก็บใน Drive แบบส่วนตัวแล้ว')}catch(e){toast(e.message)}});document.querySelectorAll('[data-view-photo]').forEach(b=>b.onclick=()=>{let p=get(b.dataset.viewPhoto);modal('<h2>ภาพถ่าย</h2><img style="width:100%;max-height:70vh;object-fit:contain" src="'+esc(p.data)+'" alt="ภาพถ่าย">')});document.querySelectorAll('[data-download-photo]').forEach(b=>b.onclick=()=>{let p=get(b.dataset.downloadPhoto);downloadData(p.data,'KPBS-'+p.id+'.jpg')});document.querySelectorAll('[data-print-photo]').forEach(b=>b.onclick=()=>{let p=get(b.dataset.printPhoto);printImage(p.data,p.size)});document.querySelectorAll('[data-share-photo]').forEach(b=>b.onclick=()=>sharePhoto(get(b.dataset.sharePhoto)).catch(e=>toast(e.message)));document.querySelectorAll('[data-delete-photo]').forEach(b=>b.onclick=async()=>{let p=get(b.dataset.deletePhoto);if(!confirm('ลบภาพนี้จากเครื่อง?'+(p.cloudId?' สำเนา Cloud จะยังอยู่':'') ))return;state.photos=state.photos.filter(x=>x.id!==p.id);log('DELETE_LOCAL',p.id);await persist();render()})}
+function guestbook(){let rows=state.guestbook.filter(g=>g.event===eventNow()?.id);$('view').innerHTML='<div class="section-head"><h2>สมุดอวยพร / Guestbook</h2><button id="exportGuest">↓ CSV</button></div><div class="grid two"><div class="card stack"><h3>เขียนคำอวยพร</h3>'+inputField('ชื่อผู้ส่ง','guestName','')+'<label class="field">คำอวยพร<textarea id="guestMessage" maxlength="500"></textarea></label>'+checkField('ยินยอมให้แสดงคำอวยพร','guestConsent',false)+'<button class="primary" id="saveGuest">บันทึกคำอวยพร</button></div><div class="card stack"><h3>คำอวยพรล่าสุด</h3>'+ (rows.map(g=>'<div class="mini-card"><div class="row space"><b>'+esc(g.name)+'</b><button class="small danger" data-guest-del="'+esc(g.id)+'">×</button></div><p>'+esc(g.message)+'</p><span class="muted">'+esc(fmt(g.date))+'</span></div>').join('')||'<div class="empty">ยังไม่มีคำอวยพร</div>')+'</div></div>';action('saveGuest',async()=>{let name=$('guestName').value.trim(),message=$('guestMessage').value.trim();if(!name||!message||!$('guestConsent').checked)throw Error('กรอกชื่อ ข้อความ และยินยอม');state.guestbook.unshift({id:uid(),event:eventNow().id,name:name.slice(0,80),message:message.slice(0,500),date:now()});log('GUESTBOOK',name);await persist();render();toast('บันทึกแล้ว')});action('exportGuest',()=>csvDownload(['date','name','message'],rows.map(g=>[g.date,g.name,g.message]),'KPBS-guestbook.csv'));document.querySelectorAll('[data-guest-del]').forEach(b=>b.onclick=async()=>{if(confirm('ลบคำอวยพร?')){state.guestbook=state.guestbook.filter(g=>g.id!==b.dataset.guestDel);await persist();render()}})}
+function display(){clearInterval(displayTimer);let ps=localPhotos();$('view').innerHTML='<div class="section-head"><h2>Live Photo Display</h2><div class="row"><button id="displayPrev">←</button><button id="displayNext">→</button><button id="displayFull">⛶ เต็มหน้าจอ</button></div></div><div id="displayScreen" class="display-screen"></div><div class="row" style="margin-top:15px">'+inputField('เปลี่ยนภาพทุก (วินาที)','displaySec',state.settings.displaySeconds,'number','min="2" max="60"')+'<button id="displayApply">ใช้เวลา</button><button id="openDisplay">เปิดหน้าจอแยก</button></div>';function show(){if(!ps.length){$('displayScreen').innerHTML='<div style="text-align:center"><h2>'+esc(eventNow()?.name)+'</h2><p>รอภาพจาก Photo Booth</p></div>';return}displayIndex=(displayIndex+ps.length)%ps.length;$('displayScreen').innerHTML='<img src="'+esc(ps[displayIndex].data)+'" alt="ภาพกิจกรรม"><p>'+esc(eventNow()?.name)+' · '+(displayIndex+1)+' / '+ps.length+'</p>'}show();action('displayPrev',()=>{displayIndex--;show()});action('displayNext',()=>{displayIndex++;show()});action('displayFull',()=>{$('displayScreen').requestFullscreen?.().catch(()=>toast('ไม่รองรับเต็มหน้าจอ'))});action('displayApply',async()=>{state.settings.displaySeconds=Math.max(2,Math.min(60,+$('displaySec').value||5));await persist();display()});action('openDisplay',()=>window.open(location.href.split('#')[0]+'#display','_blank'));displayTimer=setInterval(()=>{displayIndex++;show()},state.settings.displaySeconds*1000)}
+function csvDownload(headers,rows,name){let f=v=>'"'+String(v??'').replace(/^[=+\-@\t\r]/,"'$&").replaceAll('"','""')+'"';downloadBlob(new Blob(['\ufeff'+[headers,...rows].map(r=>r.map(f).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),name)}
+function reports(){let total=state.photos.length,max=Math.max(1,...state.events.map(e=>state.photos.filter(p=>p.event===e.id).length));$('view').innerHTML='<div class="section-head"><h2>รายงาน / Reports</h2><button id="exportReport">↓ CSV</button></div><div class="grid four">'+stat('▧','ภาพทั้งหมด',total)+stat('▣','กิจกรรม',state.events.length)+stat('▤','คำสั่งพิมพ์',state.prints.length)+stat('♡','คำอวยพร',state.guestbook.length)+'</div><div class="grid two" style="margin-top:16px"><div class="card stack"><h3>ภาพตามกิจกรรม</h3>'+state.events.map(e=>{let n=state.photos.filter(p=>p.event===e.id).length;return '<div><div class="row space"><span>'+esc(e.name)+'</span><b>'+n+'</b></div><div class="progress-track"><div style="width:'+n/max*100+'%"></div></div></div>'}).join('')+'</div><div class="card stack"><h3>ประวัติล่าสุด</h3><div class="table-wrap"><table><thead><tr><th>วันเวลา</th><th>กิจกรรม</th></tr></thead><tbody>'+state.logs.slice(0,20).map(l=>'<tr><td>'+esc(fmt(l.date))+'</td><td>'+esc(l.action)+'<br><small>'+esc(l.detail)+'</small></td></tr>').join('')+'</tbody></table></div></div></div>';action('exportReport',()=>csvDownload(['event','photos','guestbook','print_requests'],state.events.map(e=>[e.name,state.photos.filter(p=>p.event===e.id).length,state.guestbook.filter(p=>p.event===e.id).length,state.prints.filter(p=>p.event===e.id).length]),'KPBS-report.csv'))}
+function settings(){let s=state.settings;$('view').innerHTML='<div class="section-head"><h2>ตั้งค่าระบบ / Settings</h2><button id="setupWizard">Setup Wizard</button></div><div class="grid two"><div class="card stack"><h3>ทั่วไปและธีม</h3><div class="formgrid">'+inputField('ชื่อสตูดิโอ','studioName',s.name)+selectField('ภาษา','language',[['th','ไทย'],['en','English (navigation)']],s.lang)+selectField('นับถอยหลัง','defaultDelay',[0,3,5,10,15],s.countdown)+selectField('รูปภาพ','defaultFit',[['cover','ครอป'],['contain','ไม่ครอป']],s.fit)+'</div><div class="row">'+themeColors.map((c,i)=>'<button data-theme="'+i+'" title="Theme '+(i+1)+'" style="width:30px;height:30px;padding:0;background:'+c+';border:'+(i===s.theme?'3px solid var(--ink)':'1px solid var(--border)')+'"></button>').join('')+'</div>'+checkField('Dark mode','darkMode',s.dark)+checkField('ขอความยินยอมทุกกิจกรรม','defaultConsent',s.consent)+'<button id="saveSettings" class="primary">บันทึก</button></div><div class="card stack"><h3>Google Apps Script / Drive</h3>'+inputField('Web App URL (/exec)','cloudUrl',s.cloudUrl)+inputField('ชื่อผู้ใช้ Cloud','cloudUser','owner')+inputField('รหัสผ่าน Cloud','cloudPass','','password')+'<div class="row"><button id="connectCloud" class="primary">เชื่อมต่อ</button><button id="disconnectCloud">ออกจากระบบ</button><button id="openGas">เปิด GAS</button></div><span class="muted">'+(cloudToken?'เชื่อมต่ออยู่':'ยังไม่เชื่อมต่อ')+' · ต้องติดตั้ง Apps Script ก่อน</span><button id="manageUsers">จัดการผู้ใช้ Cloud</button><button id="syncMetadata">สำรองข้อมูลกิจกรรม/แม่แบบขึ้น Sheets</button></div><div class="card stack"><h3>สำรองและกู้คืน</h3><p class="muted">ไฟล์สำรองมีภาพและข้อมูลกิจกรรม โปรดเก็บไว้ในที่ปลอดภัย</p><button id="backup">↓ Backup JSON</button><button id="restore">↑ Restore JSON</button><button class="danger" id="resetData">ล้างข้อมูลในเครื่อง</button></div><div class="card stack"><h3>ข้อมูลระบบ</h3><div>KPBS V1.0 · Local IndexedDB</div><div class="muted">ฐานข้อมูล 12 ชีตเมื่อเชื่อมต่อ Cloud · ภาพจัดเก็บใน Drive แบบส่วนตัว · ระบบ AI/DSLR เป็นส่วนต่อยอด</div><button id="showHelp">วิธีใช้งาน</button></div></div>';document.querySelectorAll('[data-theme]').forEach(b=>b.onclick=()=>{state.settings.theme=+b.dataset.theme;applyTheme();document.querySelectorAll('[data-theme]').forEach(x=>x.style.border=+x.dataset.theme===state.settings.theme?'3px solid var(--ink)':'1px solid var(--border)')});action('saveSettings',async()=>{s.name=$('studioName').value.trim()||defaultSettings.name;s.lang=$('language').value;s.countdown=+$('defaultDelay').value;s.fit=$('defaultFit').value;s.dark=$('darkMode').checked;s.consent=$('defaultConsent').checked;s.cloudUrl=$('cloudUrl').value.trim();s.setup=true;await persist();render();toast('บันทึกการตั้งค่าแล้ว')});action('setupWizard',setupWizard);action('connectCloud',async()=>{s.cloudUrl=$('cloudUrl').value.trim();await connectCloud($('cloudUser').value,$('cloudPass').value);await persist();render();toast('เชื่อมต่อ Cloud แล้ว')});action('disconnectCloud',async()=>{if(cloudToken)try{await cloud('logout',{})}catch{}cloudToken='';bridge?.remove();bridge=null;bridgeWindow=null;render();toast('ออกจากระบบ')});action('openGas',()=>{let url=validGas($('cloudUrl').value);window.open(url,'_blank','noopener')});action('manageUsers',manageUsers);action('syncMetadata',async()=>{await cloud('sync',{events:state.events.map(({logo,...e})=>e),templates:state.custom.map(({backgroundImage,frameImage,layers,...t})=>({...t,layers:layers.filter(l=>l.type==='text')})),guestbook:state.guestbook,prints:state.prints,layouts:['strip','grid','portrait'].map(id=>({id,name:id})),filters:filterList.map((f,i)=>({id:'F'+i,name:f[0],filter:f[1]})),settings:{name:s.name,lang:s.lang,theme:s.theme}});toast('สำรองข้อมูลขึ้น Sheets แล้ว')});action('backup',()=>downloadBlob(new Blob([JSON.stringify(state)],{type:'application/json'}),'KPBS-backup-'+Date.now()+'.json'));action('restore',()=>pickFiles(async f=>{let o=JSON.parse(await f[0].text());if(!o.settings||!Array.isArray(o.events)||!o.events.length||!Array.isArray(o.photos)||!Array.isArray(o.custom)||!Array.isArray(o.guestbook))throw Error('ไฟล์สำรองไม่ถูกต้อง');if(!confirm('แทนที่ข้อมูลในเครื่องทั้งหมด?'))return;for(let p of o.photos)if(!/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(p.data))throw Error('พบข้อมูลภาพไม่ถูกต้อง');state={...initial(),...o,settings:{...defaultSettings,...o.settings}};await persist();render();toast('กู้คืนแล้ว')},'application/json,.json',false));action('resetData',async()=>{if(!confirm('ล้างข้อมูลทั้งหมดในเครื่อง? ไม่ลบ Cloud'))return;state=initial();shots=[];chooseTemplate('T001');await persist();go('dashboard')});action('showHelp',()=>modal('<h2>คู่มือย่อ</h2><ol><li>เลือกกิจกรรมและแม่แบบ</li><li>เปิดกล้องหรืออัปโหลดภาพ</li><li>ถ่ายครบทุกช่อง เลือกฟิลเตอร์</li><li>บันทึกหรือพิมพ์ภาพ</li><li>เชื่อมต่อ Cloud และสร้าง QR สำหรับแชร์</li></ol><p>หากกล้องไม่เปิด ให้ใช้ HTTPS/localhost และตรวจสอบสิทธิ์กล้อง</p>'))}
+function setupWizard(){modal('<h2>ตั้งค่าครั้งแรก</h2><div class="stack" style="margin-top:18px">'+inputField('ชื่อสตูดิโอ','setupName',state.settings.name)+inputField('ชื่อกิจกรรมแรก','setupEvent',eventNow()?.name||'')+selectField('ภาษา','setupLang',[['th','ไทย'],['en','English navigation']],state.settings.lang)+selectField('เวลานับถอยหลัง','setupDelay',[0,3,5,10,15],state.settings.countdown)+'<button id="setupFinish" class="primary">เริ่มใช้งาน</button></div>');action('setupFinish',async()=>{state.settings.name=$('setupName').value.trim()||defaultSettings.name;eventNow().name=$('setupEvent').value.trim()||'Demo Event';state.settings.lang=$('setupLang').value;state.settings.countdown=+$('setupDelay').value;state.settings.setup=true;await persist();closeModal();render();toast('ตั้งค่าเรียบร้อย')})}
+const enc=new TextEncoder();const bytesOf=async data=>new Uint8Array(await (await fetch(data)).arrayBuffer());const le16=n=>[n&255,n>>>8&255],le32=n=>[n&255,n>>>8&255,n>>>16&255,n>>>24&255];const crcTable=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});function crc32(b){let c=0xffffffff;for(let v of b)c=crcTable[(c^v)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+async function zipPhotos(ps){if(!ps.length)throw Error('ไม่มีภาพ');let chunks=[],central=[],offset=0;for(let p of ps){let name=enc.encode('KPBS-'+p.id+'.jpg'),data=await bytesOf(p.data),crc=crc32(data);let header=new Uint8Array([80,75,3,4,...le16(20),...le16(0x800),0,0,0,0,0,0,...le32(crc),...le32(data.length),...le32(data.length),...le16(name.length),0,0]);chunks.push(header,name,data);let c=new Uint8Array([80,75,1,2,20,0,20,0,...le16(0x800),0,0,0,0,0,0,...le32(crc),...le32(data.length),...le32(data.length),...le16(name.length),0,0,0,0,0,0,0,0,0,0,0,0,...le32(offset)]);central.push(c,name);offset+=header.length+name.length+data.length}let centralSize=central.reduce((n,b)=>n+b.length,0);let end=new Uint8Array([80,75,5,6,0,0,0,0,...le16(ps.length),...le16(ps.length),...le32(centralSize),...le32(offset),0,0]);downloadBlob(new Blob([...chunks,...central,end],{type:'application/zip'}),'KPBS-gallery.zip');toast('ส่งออก ZIP แล้ว')}
+async function exportAnimation(boomerang){let images=shots.filter(Boolean);if(images.length<2)throw Error('ต้องมีอย่างน้อย 2 ภาพ');if(boomerang)images=[...images,...images.slice(1,-1).reverse()];let w=400,h=300,parts=[],p=(...b)=>parts.push(Uint8Array.from(b)),txt=s=>parts.push(enc.encode(s));txt('GIF89a');p(...le16(w),...le16(h),0xf7,0,0);let palette=[];for(let i=0;i<256;i++)palette.push(Math.round((i>>5)*255/7),Math.round(((i>>2)&7)*255/7),(i&3)*85);parts.push(Uint8Array.from(palette));p(0x21,0xff,11);txt('NETSCAPE2.0');p(3,1,0,0,0);let canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;let ctx=canvas.getContext('2d',{willReadFrequently:true});for(let src of images){ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);imageFit(ctx,await loadImage(src),{x:0,y:0,w,h},'cover');let d=ctx.getImageData(0,0,w,h).data;let output=[],buf=0,bits=0,write=code=>{buf|=code<<bits;bits+=9;while(bits>=8){output.push(buf&255);buf>>>=8;bits-=8}};write(256);let n=0;for(let i=0;i<d.length;i+=4){if(n>=200){write(256);n=0}write((d[i]&224)|((d[i+1]>>3)&28)|(d[i+2]>>6));n++}write(257);if(bits)output.push(buf&255);p(0x21,0xf9,4,4,...le16(boomerang?12:55),0,0,0x2c,0,0,0,0,...le16(w),...le16(h),0,8);for(let i=0;i<output.length;i+=255){let block=output.slice(i,i+255);p(block.length);parts.push(Uint8Array.from(block))}p(0)}p(0x3b);downloadBlob(new Blob(parts,{type:'image/gif'}),'KPBS-'+(boomerang?'boomerang':'animation')+'.gif');toast('ส่งออก GIF แล้ว')}
+function validGas(raw){let url=new URL(raw);if(url.protocol!=='https:'||url.hostname!=='script.google.com'||!/^\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url.pathname))throw Error('ใช้ URL Web App https://script.google.com/macros/s/.../exec');return url.origin+url.pathname}
+function gasRun(action,payload,token=''){return new Promise((res,rej)=>google.script.run.withSuccessHandler(r=>r?.ok?res(r.value):rej(Error(r?.error||'Cloud error'))).withFailureHandler(e=>rej(Error(e.message||String(e)))).cloudApi(action,payload,token))}
+function usesGas(){return typeof google!=='undefined'&&google.script?.run}
+function bridgeRun(action,payload,token=''){return new Promise((res,rej)=>{let id=uid();let timer=setTimeout(()=>{bridgePending.delete(id);rej(Error('Cloud ไม่ตอบสนอง (ตรวจสอบ deployment / GitHub origin)'))},25000);bridgePending.set(id,{res,rej,timer});if(bridge.dataset.innerOrigin){bridgeWindow?.postMessage({kpbs:'request',nonce:bridgeNonce,id,action,payload,token},bridge.dataset.innerOrigin)}})}
+let bridgeWindow=null;
+window.addEventListener('message',e=>{if(!bridge||!bridgeNonce||!e.data||e.data.nonce!==bridgeNonce||!(e.origin==='https://script.google.com'||/^https:\/\/[a-z0-9-]+[.-]script\.googleusercontent\.com$/.test(e.origin)||e.origin==='https://script.googleusercontent.com'))return;if(e.data.kpbs==='ready'&&!bridgeWindow){bridgeWindow=e.source;bridge.dataset.innerOrigin=e.origin;bridge.dispatchEvent(new Event('kpbs-ready'))}if(e.data.kpbs==='response'&&e.source===bridgeWindow){let p=bridgePending.get(e.data.id);if(!p)return;clearTimeout(p.timer);bridgePending.delete(e.data.id);e.data.ok?p.res(e.data.value):p.rej(Error(e.data.error||'Cloud error'))}});
+async function connectCloud(user,pass){if(!pass)throw Error('กรอกรหัสผ่าน');if(usesGas()){cloudToken=await gasRun('login',{user,pass});return}let url=validGas(state.settings.cloudUrl);if(location.protocol!=='https:')throw Error('Cloud bridge ต้องใช้ GitHub Pages HTTPS หรือเปิด GAS โดยตรง');bridge?.remove();bridgeWindow=null;bridge=document.createElement('iframe');bridge.hidden=true;bridgeNonce=uid();bridge.src=url+'?bridge=1&nonce='+encodeURIComponent(bridgeNonce)+'&origin='+encodeURIComponent(location.origin);let ready=new Promise((res,rej)=>{let timer=setTimeout(()=>rej(Error('เชื่อมต่อไม่ได้: ตั้งค่า GitHub origin ใน Apps Script และเผยแพร่ Web App')),22000);bridge.addEventListener('kpbs-ready',()=>{clearTimeout(timer);res()},{once:true})});document.body.append(bridge);await ready;cloudToken=await bridgeRun('login',{user,pass})}
+async function cloud(action,payload){if(!cloudToken)throw Error('เชื่อมต่อ Cloud ในหน้า Settings ก่อน');return usesGas()?gasRun(action,payload,cloudToken):bridgeRun(action,payload,cloudToken)}
+async function sharePhoto(p){if(!p)throw Error('ไม่พบภาพ');if(!cloudToken){modal('<h2>แชร์ภาพด้วย QR</h2><p>QR สำหรับดาวน์โหลดข้ามเครื่องต้องมี Cloud URL จริง ไม่สามารถใช้ภาพในเครื่องเป็นลิงก์สาธารณะได้</p><button id="qrSettings" class="primary">เชื่อมต่อ Cloud</button>');action('qrSettings',()=>{closeModal();go('settings')});return}if(!confirm('สร้างลิงก์สำหรับผู้มี QR ดาวน์โหลดภาพนี้? กรุณาตรวจสอบความยินยอมของผู้ถ่ายภาพ'))return;let e=state.events.find(x=>x.id===p.event)||eventNow(),r=await cloud('share',{id:p.id,cloudId:p.cloudId||'',event:p.event,data:p.data,consent:true,days:e.days||7});p.cloudId=r.id;await persist();modal('<h2>QR Code ดาวน์โหลดภาพ</h2><canvas class="qr" id="qrCanvas"></canvas><p class="muted">ลิงก์หมดอายุ '+esc(fmt(r.expires))+' · ผู้มีลิงก์สามารถดาวน์โหลดได้</p><input id="shareUrl" readonly value="'+esc(r.url)+'"><div class="row"><button id="copyLink">คัดลอกลิงก์</button><button id="downloadQr">↓ QR PNG</button></div>');qrDraw(r.url,$('qrCanvas'));action('copyLink',async()=>{try{await navigator.clipboard.writeText(r.url);toast('คัดลอกแล้ว')}catch{$('shareUrl').select();toast('เลือกข้อความแล้ว กด Copy')}});action('downloadQr',()=>downloadData($('qrCanvas').toDataURL(),'KPBS-QR.png'))}
+function qrDraw(s,canvas){let qr=new QRCode(-1,1);qr.addData(s);qr.make();let n=qr.getModuleCount(),unit=Math.max(4,Math.floor(320/(n+8)));canvas.width=canvas.height=(n+8)*unit;let x=canvas.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,canvas.width,canvas.height);x.fillStyle='#000';for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(qr.isDark(r,c))x.fillRect((c+4)*unit,(r+4)*unit,unit,unit)}
+async function cloudGallery(){let p=await cloud('listPhotos',{});modal('<h2>Cloud Gallery</h2><div class="stack" style="margin-top:18px">'+(p.length?p.map(r=>'<div class="mini-card"><div>'+esc(r.event)+' · '+esc(fmt(r.date))+'</div><div class="row"><button data-cloud-view="'+esc(r.id)+'">ดาวน์โหลด</button><button data-cloud-revoke="'+esc(r.id)+'">ยกเลิกลิงก์</button><button class="danger" data-cloud-delete="'+esc(r.id)+'">ลบ Cloud</button></div></div>').join(''):'<div class="empty">ไม่มีภาพบน Cloud</div>')+'</div>');document.querySelectorAll('[data-cloud-view]').forEach(b=>b.onclick=async()=>{try{let r=await cloud('getPhoto',{id:b.dataset.cloudView});downloadData(r.data,'KPBS-cloud.jpg')}catch(e){toast(e.message)}});document.querySelectorAll('[data-cloud-revoke]').forEach(b=>b.onclick=async()=>{try{await cloud('revoke',{id:b.dataset.cloudRevoke});toast('ยกเลิกลิงก์แล้ว')}catch(e){toast(e.message)}});document.querySelectorAll('[data-cloud-delete]').forEach(b=>b.onclick=async()=>{if(confirm('ลบไฟล์จาก Cloud?'))try{await cloud('deletePhoto',{id:b.dataset.cloudDelete});toast('ลบแล้ว');cloudGallery()}catch(e){toast(e.message)}})}
+async function manageUsers(){let users=await cloud('users',{});modal('<h2>ผู้ใช้ Cloud</h2><div class="stack" style="margin-top:18px">'+users.map(u=>'<div class="row space"><span>'+esc(u.user)+' · '+esc(u.role)+'</span>'+(u.user==='owner'?'':'<button data-user-del="'+esc(u.user)+'" class="danger">ลบ</button>')+'</div>').join('')+inputField('ชื่อผู้ใช้ใหม่','newCloudUser','')+inputField('รหัสผ่านอย่างน้อย 12 ตัว','newCloudPass','','password')+selectField('สิทธิ์','newCloudRole',['admin','operator'],'operator')+'<button id="createCloudUser" class="primary">เพิ่ม / เปลี่ยนรหัสผู้ใช้</button></div>');action('createCloudUser',async()=>{await cloud('setUser',{user:$('newCloudUser').value,pass:$('newCloudPass').value,role:$('newCloudRole').value});toast('บันทึกผู้ใช้แล้ว');manageUsers()});document.querySelectorAll('[data-user-del]').forEach(b=>b.onclick=async()=>{if(confirm('ลบผู้ใช้นี้?'))try{await cloud('deleteUser',{user:b.dataset.userDel});manageUsers()}catch(e){toast(e.message)}})}
+async function showShared(token){sharedMode=true;$('app').innerHTML='<main class="card" style="max-width:700px;margin:25px auto;text-align:center"><h2>KPBS Photo Download</h2><p id="shareStatus">กำลังโหลดภาพ...</p><div id="publicPhoto"></div></main>';try{let r=await gasRun('publicPhoto',{token});$('shareStatus').textContent='ภาพพร้อมดาวน์โหลด';$('publicPhoto').innerHTML='<img src="'+esc(r.data)+'" style="max-width:100%;max-height:70vh;object-fit:contain" alt="ภาพกิจกรรม"><p><button class="primary" id="publicDownload">↓ ดาวน์โหลด JPG</button></p>';action('publicDownload',()=>downloadData(r.data,'KPBS-photo.jpg'))}catch(e){$('shareStatus').textContent=e.message}}
+function initBridge(config){document.body.innerHTML='<p>KPBS cloud bridge</p>';let origin=config.origin,nonce=config.nonce;if(!origin||!nonce)return;let parent=window.top;window.addEventListener('message',e=>{if(e.origin!==origin||e.source!==parent||e.data?.kpbs!=='request'||e.data.nonce!==nonce)return;let d=e.data;gasRun(d.action,d.payload,d.token).then(value=>parent.postMessage({kpbs:'response',nonce,id:d.id,ok:true,value},origin)).catch(err=>parent.postMessage({kpbs:'response',nonce,id:d.id,ok:false,error:err.message},origin))});parent.postMessage({kpbs:'ready',nonce},origin)}
+async function init(){let conf=window.KPBS_CONFIG||{};if(conf.bridge){initBridge(conf);return}if(conf.share){await showShared(conf.share);return}try{await loadState()}catch(e){toast('พื้นที่เก็บข้อมูลไม่พร้อม: '+e.message)}chooseTemplate(eventNow()?.template||'T001');caption=eventNow()?.caption||caption;watermark=eventNow()?.watermark||watermark;let start=location.hash.slice(1);if(navItems.some(n=>n[0]===start))page=start;$('fileInput').onchange=async()=>{let f=Array.from($('fileInput').files||[]);if(!f.length||!uploadHandler)return;try{await uploadHandler(f)}catch(e){toast(e.message)}};action('collapse',()=>$('app').classList.toggle('collapsed'));action('mobileMenu',()=>$('sidebar').classList.toggle('open'));action('themeToggle',async()=>{state.settings.dark=!state.settings.dark;await persist();applyTheme()});action('quickBooth',()=>go('booth'));action('closeModal',closeModal);document.addEventListener('keydown',e=>{if(e.key==='Escape')$('app').classList.remove('kiosk');if(e.code==='Space'&&page==='booth'&&stream&&!['INPUT','TEXTAREA','SELECT','BUTTON'].includes(document.activeElement?.tagName)&&!$('modal').open){e.preventDefault();captureOne().catch(x=>toast(x.message))}});window.addEventListener('beforeunload',stopCamera);render();if(!state.settings.setup&&page==='dashboard')setTimeout(()=>setupWizard(),200)}
+init().catch(e=>{console.error(e);toast(e.message)});
+
+</script>
+</body></html>
